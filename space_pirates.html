@@ -1,123 +1,203 @@
 <!DOCTYPE html>
 <html lang="en">
-  <head>
-    <!-- Required meta tags -->
-    <meta charset="utf-8">
-    <meta http-equiv="X-UA-Compatible" content="IE=edge">
-    <meta content="width=device-width, initial-scale=1.0" name="viewport">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Space Pirates — Caila Robson-Kullman</title>
+  <meta name="description" content="Built a dungeon-crawler that combines exploration and progression with systems designed to help players succeed.">
 
-    <!-- CSS Styles -->
-    <link rel="stylesheet" href="assets/css/styles.css"/>
+  <!-- Fonts -->
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Instrument+Sans:wght@400;500;600&amp;family=Newsreader:ital,opsz,wght@0,6..72,300;0,6..72,400;0,6..72,500;1,6..72,300;1,6..72,400&amp;display=swap">
 
-    <!-- Favicons -->
-    <link rel="apple-touch-icon" sizes="180x180" href="assets/icons/icon-crk-large.png?"/>
-    <link rel="icon" type="image/png" sizes="32x32" href="assets/icons/icon-crk-small.png?"/>
+  <!-- Styles -->
+  <link rel="stylesheet" href="assets/css/styles.css">
 
-    <title>Caila Robson-Kullman's Portfolio</title>
-  </head>
+  <!-- Favicons -->
+  <link rel="apple-touch-icon" sizes="180x180" href="assets/icons/icon-crk-large.png">
+  <link rel="icon" type="image/png" sizes="32x32" href="assets/icons/icon-crk-small.png">
+</head>
 
-  <body>
-    <!-- Navbar -->
-    <nav>
-      <a href="index.html" class="nav-link"><h2>Caila Robson-Kullman</h2></a>
-      <ul class="navigation">          
-        <li><a href="index.html" class="nav-link selected">Work</a></li>
-        <li><a href="about.html" class="nav-link">About</a></li>
-        <li><a href="assets/files/Caila_Robson-Kullman_Resume.pdf" class="nav-link" target="_blank">Resume</a></li>
-        <li><a href="contact.html" class="nav-link">Contact</a></li>
+<body>
+<div class="page">
+  <a class="skip" href="#main">Skip to content</a>
+
+  <!-- Header -->
+  <header class="site-header">
+    <div class="wrap site-header__inner">
+      <a class="brand" href="index.html">
+        <span class="brand__name">Caila Robson-Kullman</span>
+        <span class="brand__role">UX &amp; Product Designer</span>
+      </a>
+      <nav class="nav-desktop" aria-label="Primary">
+        <ul class="bare">
+          <li><a class="nav-link" href="index.html" aria-current="page">Work</a></li>
+          <li><a class="nav-link" href="about.html">About</a></li>
+          <li><a class="nav-link" href="resume.html">Resume</a></li>
+          <li><a class="nav-link" href="contact.html">Contact</a></li>
+        </ul>
+      </nav>
+      <button type="button" class="menu-btn" aria-expanded="false" aria-controls="mobile-menu">Menu</button>
+    </div>
+  </header>
+
+  <!-- Mobile menu -->
+  <div class="mobile-menu" id="mobile-menu">
+    <nav aria-label="Mobile">
+      <ul class="bare">
+          <li><a class="mobile-menu__link" href="index.html" aria-current="page">Work</a></li>
+          <li><a class="mobile-menu__link" href="about.html">About</a></li>
+          <li><a class="mobile-menu__link" href="resume.html">Resume</a></li>
+          <li><a class="mobile-menu__link" href="contact.html">Contact</a></li>
       </ul>
-      <!-- hamburger menu (hide nav menu on small screens) -->
-      <button class="burger-menu" id="burger-menu">
-        <img src="assets/icons/icon-burger-menu.svg" class="bars" alt="burger-menu">
-      </button>
     </nav>
+    <div class="mobile-menu__contact">
+      <a href="mailto:caila.robson-kullman@protonmail.com">caila.robson-kullman@protonmail.com</a>
+      <a href="https://www.linkedin.com/in/caila-robson-kullman-72b5b3263/" target="_blank" rel="noopener">LinkedIn ↗</a>
+    </div>
+  </div>
 
-    <!-- Section -->
-    <div id="project" class="project">
-      <div class="project-header">
-        <h1>Space Pirates</h1>
-        <p class="project-bold">Game Design · Development · Reward System</p>
-        <p>Built a dungeon-crawler that combines exploration and progression with systems designed to help players succeed.</p>
+  <main id="main" tabindex="-1">
+
+    <article style="--accent:#4A4E63;--tint:#DFE0E5">
+      <header class="cs-head">
+        <div class="wrap cs-head__inner">
+          <a class="text-link" style="font-size:14px;text-decoration:none" href="additional_work.html"><span aria-hidden="true">←</span> Additional work</a>
+          <div class="cs-head__meta">
+            <span class="num">07</span>
+            <span class="eyebrow" style="color:var(--ink-4)">Academic · 1 semester</span>
+          </div>
+          <h1>Space Pirates</h1>
+          <div class="cs-head__row">
+            <p class="cs-head__subtitle">Built a dungeon-crawler that combines exploration and progression with systems designed to help players succeed.</p>
+            <ul class="bare pill-row" aria-label="Disciplines"><li class="pill pill--outline">Game Design</li><li class="pill pill--outline">Development</li><li class="pill pill--outline">Reward System</li></ul>
+          </div>
+        </div>
+      </header>
+      <div class="cs-hero">
+        <div class="wrap"><img src="assets/images/img_space_pirates.jpg" width="1890" height="1326" alt="Space Pirates"></div>
       </div>
-      <img src="assets/images/img_space_pirates.jpg" alt="Space Pirates">
 
-      <div class="project-container">
-        <div class="project-details">
-          <p><span class="project-bold">Role</span></p>
-          <p>Game Designer · Programmer</p>
-          <p><span class="project-bold">Context</span></p>
-          <p>University of Saskatchewan — Academic Project</p>
-          <p><span class="project-bold">Timeline</span></p>
-          <p>3 months</p>
-          <p><span class="project-bold">Focus</span></p>
-          <p>Game Design · Interaction · AI & Pathfinding · Gameplay Testing · Visual Artist</p>
-          <p><span class="project-bold">Tools</span></p>
-          <p>Unity · Visual Studio Code</p>
-          <p><span class="project-bold">Technology</span></p>
-          <p>C#:</p>
+
+      <section class="wrap overview" aria-label="Overview">
+        <dl class="facts">
+          <dt>Role</dt>
+          <dd>Game Designer · Programmer</dd>
+          <dt>Context</dt>
+          <dd>University of Saskatchewan — Academic Project</dd>
+          <dt>Timeline</dt>
+          <dd>3 months</dd>
+          <dt>Focus</dt>
+          <dd>Game Design · Interaction · AI &amp; Pathfinding · Gameplay Testing · Visual Artist</dd>
+          <dt>Tools</dt>
+          <dd>Unity · Visual Studio Code</dd>
+          <dt>Technology</dt>
+          <dd>C#</dd>
+        </dl>
+        <div class="overview__text">
+          <p class="eyebrow">Overview</p>
+          <p class="overview__lede">Space Pirates is a third-person dungeon crawler set in an abandoned space outpost. Playing as a lone astronaut, you must explore the mysterious space station and find a way to escape before the lights go out and the enemy finds you.</p>
+          <div class="body-copy">
+            <p>The game uses infinite procedural content to create continuously changing environments, with adjustable difficulty designed to support different levels of player ability. AI agents use path-planning systems to navigate the generated spaces and respond to the player's movement, creating a dynamic challenge as they explore.</p>
+            <p>Developed over one semester by a six-member team, the project explored how procedural level generation, AI, rewards, visual feedback, audio, and gameplay systems can work together to guide players and support progression.</p>
+          </div>
+
+        </div>
+      </section>
+
+      <div class="wrap cs-body">
+        <nav class="toc" aria-label="Case study sections">
+          <p class="eyebrow eyebrow--sm c-muted">Contents</p>
+          <ol class="bare">
+            <li><a href="#sec-0"><span>01</span>Contributions</a></li>
+            <li><a href="#sec-1"><span>02</span>Play Our Game</a></li>
+            <li><a href="#sec-2"><span>03</span>The Main Team</a></li>
+          </ol>
+        </nav>
+        <div class="cs-sections">
+
+        <section class="cs-section" id="sec-0" aria-labelledby="sec-h-0">
+          <div class="cs-section__head">
+            <span class="num">01</span>
+            <h2 id="sec-h-0">Contributions</h2>
+          </div>
+          <p class="para">Contributed to the game's overall design concept, visual art and audio elements, gameplay testing, and implementation of five distinct reward categories: Access, Facility, Sustenance, Glory, and Praise.</p>
+          <h3>Start Menu</h3>
+          <figure class="figure">
+            <div class="figure__frame"><img src="assets/images/img_space_pirates_menu.jpg" width="1890" height="1057" alt="Space Pirates start menu" loading="lazy"></div>
+            <figcaption>Space Pirates start menu</figcaption>
+          </figure>
+          <h3>Menu Controls</h3>
+          <figure class="figure">
+            <div class="figure__frame"><img src="assets/images/img_space_pirates_controls.jpg" width="1890" height="1063" alt="&quot;How to Play&quot; screen explaining the controls and rules" loading="lazy"></div>
+            <figcaption>&quot;How to Play&quot; screen explaining the controls and rules</figcaption>
+          </figure>
+          <h3>Game Play</h3>
+          <figure class="figure">
+            <div class="figure__frame"><img src="assets/images/img_space_pirates_play.jpg" width="1890" height="1056" alt="Gameplay: exploring a dark dungeon level with the score and high score" loading="lazy"></div>
+            <figcaption>Gameplay: exploring a dark dungeon level with the score and high score</figcaption>
+          </figure>
+          <h3>Close Up</h3>
+          <figure class="figure">
+            <div class="figure__frame"><img src="assets/images/img_space_pirates_close_up.jpg" width="1890" height="1054" alt="Close-up of the player character exploring a dungeon room" loading="lazy"></div>
+            <figcaption>Close-up of the player character exploring a dungeon room</figcaption>
+          </figure>
+        </section>
+
+        <section class="cs-section" id="sec-1" aria-labelledby="sec-h-1">
+          <div class="cs-section__head">
+            <span class="num">02</span>
+            <h2 id="sec-h-1">Play Our Game</h2>
+          </div>
+          <div class="itch">
+            <iframe src="https://itch.io/embed/1507228" title="Space Pirates by CailaR-K" loading="lazy"><a href="https://cailar-k.itch.io/space-pirates">Space Pirates by CailaR-K</a></iframe>
+            <a class="btn btn--dark" href="https://cailar-k.itch.io/space-pirates" target="_blank" rel="noopener">Play on itch.io <span aria-hidden="true">↗</span></a>
+          </div>
+        </section>
+
+        <section class="cs-section" id="sec-2" aria-labelledby="sec-h-2">
+          <div class="cs-section__head">
+            <span class="num">03</span>
+            <h2 id="sec-h-2">The Main Team</h2>
+          </div>
+          <figure class="figure">
+            <div class="figure__frame"><img src="assets/images/img_space_pirates_team.jpg" width="1890" height="1126" alt="The Space Pirates team meeting over video call" loading="lazy"></div>
+            <figcaption>The Space Pirates team meeting over video call</figcaption>
+          </figure>
+        </section>
         </div>
       </div>
 
-      <div class="project-container">
-        <p>
-          Space Pirates is a third-person dungeon crawler set in an abandoned space outpost. Playing as a lone astronaut, you must explore the mysterious space station and find a way to escape before the lights go out and the enemy finds you.
-        </p>
-        <p>
-          The game uses infinite procedural content to create continuously changing environments, with adjustable difficulty designed to support different levels of player ability. AI agents use path-planning systems to navigate the generated spaces and respond to the player's movement, creating a dynamic challenge as they explore.
-        </p>
-        <p>
-          Developed over one semester by a six-member team, the project explored how procedural level generation, AI, rewards, visual feedback, audio, and gameplay systems can work together to guide players and support progression.
-        </p>
-      </div>
-
-      <div class="project-container">
-        <h2>Contributions</h2>
-        <p>
-          Contributed to the game's overall design concept, visual art and audio elements, gameplay testing, and implementation of five distinct reward categories: Access, Facility, Sustenance, Glory, and Praise.
-        </p>
-        <h3>Start Menu</h3>
-        <img src="assets/images/img_space_pirates_menu.jpg" alt="Start Menu" loading="lazy">
-        <h3>Menu Controls</h3>
-        <img src="assets/images/img_space_pirates_controls.jpg" alt="Menu Controls" loading="lazy">
-        <h3>Game Play</h3>
-        <img src="assets/images/img_space_pirates_play.jpg" alt="Game Play" loading="lazy">
-        <h3>Close Up</h3>
-        <img src="assets/images/img_space_pirates_close_up.jpg" alt="Close Up" loading="lazy">
-      </div>
-      
-      <div class="project-container">
-        <h2>Play Our Game</h2>
-        <iframe frameborder="0" src="https://itch.io/embed/1507228" width="552" height="167">
-            <a href="https://cailar-k.itch.io/space-pirates">Space Pirates by CailaR-K</a>
-        </iframe>
-      </div>
-      
-      <div class="project-container">
-        <h2>The Main Team</h2>
-        <img src="assets/images/img_space_pirates_team.jpg" alt="The Team" loading="lazy">
-      </div>
-    </div>
-
-    <!-- Footer section -->
-    <hr class="divider"></hr>
-    <footer class = "footer">
-      <a href="mailto:caila.robson-kullman@protonmail.com" target="_blank">
-        <img src="assets/icons/icon-email.svg" alt="Email" loading="lazy" class="socicon"/>
+      <a class="next-project" href="i_wet_my_plants.html">
+        <div class="wrap next-project__inner">
+          <div>
+            <p class="eyebrow c-accent-soft" style="margin-bottom:16px">Next additional project · 05</p>
+            <p class="next-project__title">I Wet My Plants</p>
+            <p class="next-project__summary">Made plant care easier to understand, manage, and maintain for individuals and businesses.</p>
+          </div>
+          <span class="next-project__arrow" aria-hidden="true">→</span>
+        </div>
       </a>
-      <a href="https://www.linkedin.com/in/caila-robson-kullman-72b5b3263/" target="_blank">
-        <img src="assets/icons/icon-linkedin.svg" alt="Linkedin" loading="lazy" class="socicon"/>
-      </a>
+    </article>
+
+  </main>
+
+  <!-- Footer -->
+  <footer class="site-footer">
+    <div class="wrap site-footer__inner">
+      <span class="site-footer__name">Caila Robson-Kullman</span>
+      <nav aria-label="Footer">
+        <a href="mailto:caila.robson-kullman@protonmail.com">Email</a>
+        <a href="https://www.linkedin.com/in/caila-robson-kullman-72b5b3263/" target="_blank" rel="noopener">LinkedIn ↗</a>
+        <a href="assets/files/Caila_Robson-Kullman_Resume.pdf" target="_blank" rel="noopener">Resume PDF ↗</a>
+        <a href="#main" data-top>Back to top ↑</a>
+      </nav>
+      <small>&copy; Caila Robson-Kullman · Saskatoon, SK</small>
     </div>
-      <p>&copy; Caila Robson-Kullman</p>
-    </footer>
-    </section>
+  </footer>
+</div>
 
-    <!-- Scroll section -->
-    <i onclick="topFunction()" class="scroll-up" id="scroll-up">
-      <img src="assets/icons/icon-arrow-up.svg" class="socicon up-arrow" alt="scroll-up">
-    </i>
-
-    <!-- Website scripts -->
-    <script src="assets/js/javascripts.js"></script>
-  </body>
+<script src="assets/js/javascripts.js" defer></script>
+</body>
 </html>

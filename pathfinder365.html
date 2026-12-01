@@ -1,279 +1,282 @@
 <!DOCTYPE html>
 <html lang="en">
-  <head>
-    <!-- Required meta tags -->
-    <meta charset="utf-8">
-    <meta http-equiv="X-UA-Compatible" content="IE=edge">
-    <meta content="width=device-width, initial-scale=1.0" name="viewport">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Pathfinder365 — Caila Robson-Kullman</title>
+  <meta name="description" content="Creating a custom booking experience from the ground up.">
 
-    <!-- CSS Styles -->
-    <link rel="stylesheet" href="assets/css/styles.css"/>
+  <!-- Fonts -->
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Instrument+Sans:wght@400;500;600&amp;family=Newsreader:ital,opsz,wght@0,6..72,300;0,6..72,400;0,6..72,500;1,6..72,300;1,6..72,400&amp;display=swap">
 
-    <!-- Favicons -->
-    <link rel="apple-touch-icon" sizes="180x180" href="assets/icons/icon-crk-large.png?"/>
-    <link rel="icon" type="image/png" sizes="32x32" href="assets/icons/icon-crk-small.png?"/>
+  <!-- Styles -->
+  <link rel="stylesheet" href="assets/css/styles.css">
 
-    <title>Caila Robson-Kullman's Portfolio</title>
-  </head>
+  <!-- Favicons -->
+  <link rel="apple-touch-icon" sizes="180x180" href="assets/icons/icon-crk-large.png">
+  <link rel="icon" type="image/png" sizes="32x32" href="assets/icons/icon-crk-small.png">
+</head>
 
-  <body>
-    <!-- Navbar -->
-    <nav>
-      <a href="index.html" class="nav-link"><h2>Caila Robson-Kullman</h2></a>
-      <ul class="navigation">          
-        <li><a href="index.html" class="nav-link selected">Work</a></li>
-        <li><a href="about.html" class="nav-link">About</a></li>
-        <li><a href="assets/files/Caila_Robson-Kullman_Resume.pdf" class="nav-link" target="_blank">Resume</a></li>
-        <li><a href="contact.html" class="nav-link">Contact</a></li>
-      </ul>
-      <!-- hamburger menu (hide nav menu on small screens) -->
-      <button class="burger-menu" id="burger-menu">
-        <img src="assets/icons/icon-burger-menu.svg" class="bars" alt="burger-menu">
-      </button>
-    </nav>
+<body>
+<div class="page">
+  <a class="skip" href="#main">Skip to content</a>
 
-    <!-- Section -->
-    <div id="project" class="project">
-      <div class="project-header">
-        <h1>Pathfinder365</h1>
-        <p class="project-bold">Product Design · UX/UI · Full-Stack Development · Tourism</p>
-        <p>Creating a custom booking experience from the ground up.</p>
-      </div>
-      <img src="assets/images/img_pathfinder365.jpg" alt="Pathfinder365">
-
-      <div class="project-container">
-        <p>
-          Pathfinder365 is a Saskatoon-based tourism startup focused on helping travellers discover local experiences. When I joined the team, there was no booking system. I researched existing tourism booking platforms, explored how a booking experience could fit into the existing website, sketched concepts, presented them to the team, translated the selected direction into Figma, and contributed to the technical planning and development of the system.
-        </p>
-      </div>
-
-      <div class="project-container">
-        <div class="project-details">
-          <p><span class="project-bold">Role</span></p>
-          <p>Product Developer · UX/UI Designer</p>
-          <p><span class="project-bold">Company</span></p>
-          <p>Pathfinder365</p>
-          <p><span class="project-bold">Timeline</span></p>
-          <p>September 2023 – April 2024</p>
-          <p><span class="project-bold">Team</span></p>
-          <ul>
-            <li>Product Developer</li>
-            <li>Full-Stack Developer</li>
-            <li>Full-Stack Developer / Team Lead</li>
-            <li>CEO</li>
-          </ul>
-          <p><span class="project-bold">Focus</span></p>
-          <p>UX Research · Product Design · Booking Systems · Full-Stack Development</p>
-          <p><span class="project-bold">Tools</span></p>
-          <p>MFigma · Visual Studio Code</p>
-          <p><span class="project-bold">Technologies</span></p>
-          <p>TypeScript · Vue.js · Python · FastAPI · SQLAlchemy · Alembic · Docker · Quasar Framework · SQL</p>
-        </div>
-      </div>
-
-      <div class="project-container">
-        <h2>My Contribution</h2>
-        <p>
-          I worked across research, product design, technical planning, and development, specifically:
-        </p>
-        <ul>
-          <li>Researched existing booking platforms and patterns.</li>
-          <li>Defined where booking should fit within the product.</li>
-          <li>Developed and presented booking concepts.</li>
-          <li>Mapped booking flows and architecture.</li>
-          <li>Designed the experience in Figma.</li>
-          <li>Planned frontend, backend, API, and database requirements.</li>
-          <li>Contributed to full-stack implementation.</li>
+  <!-- Header -->
+  <header class="site-header">
+    <div class="wrap site-header__inner">
+      <a class="brand" href="index.html">
+        <span class="brand__name">Caila Robson-Kullman</span>
+        <span class="brand__role">UX &amp; Product Designer</span>
+      </a>
+      <nav class="nav-desktop" aria-label="Primary">
+        <ul class="bare">
+          <li><a class="nav-link" href="index.html" aria-current="page">Work</a></li>
+          <li><a class="nav-link" href="about.html">About</a></li>
+          <li><a class="nav-link" href="resume.html">Resume</a></li>
+          <li><a class="nav-link" href="contact.html">Contact</a></li>
         </ul>
-      </div>
-
-      <div class="project-container">
-        <h2>Problem</h2>
-        <p>
-          How might we create a booking experience for a tourism platform when no booking system exists yet?
-        </p>
-        <p>
-          Pathfinder365 needed a way for travellers to move from discovering a tourism experience to completing a reservation.
-        </p>
-        <p>
-          The system also needed to support the different booking requirements of tourism businesses, including availability, capacity, add-ons, ticket types, payments, cancellations, and rescheduling. The challenge was to create a simple booking experience for travellers while building a flexible product architecture that could support different tourism businesses.
-        </p>
-      </div>
-
-      <div class="project-container">
-        <h2>Design Process</h2>
-        <h3>Research</h3>
-        <p>
-            I began by reviewing the existing Pathfinder365 platform and researching established tourism booking services, including Checkfront, Peek Pro, and FareHarbor. I compared their booking flows, information architecture, availability, inventory, add-ons, checkout, cancellation, and rescheduling.
-        </p>
-        <p>
-            I also explored how booking could fit naturally within Pathfinder365 rather than feeling like a separate product.
-        </p>
-
-        <h3>Key Insights</h3>
-        <p>Simple experience, complex system</p>
-        <p>
-            The traveller-facing experience needed to remain straightforward while supporting a flexible underlying system.
-        </p>
-        <p>Different businesses, different inventory</p>
-        <p>
-            Tourism businesses may need to manage everything from staff and equipment to activity capacity and multi-day reservations.
-        </p>
-
-        <p>Booking should feel integrated</p>
-        <p>
-            The experience needed to connect naturally to discovery, allowing travellers to move from finding an activity to reserving it without unnecessary friction.
-        </p>
-
-        <p>What This Meant</p>
-        <p>
-            The booking system needed to hide operational complexity from travellers while giving businesses the flexibility to manage different experiences and inventory.
-        </p>
-
-        <h3>Personas</h3>
-        <p>
-          To better understand the different needs, goals, and behaviours of Pathfinder365’s users, I created personas representing four key user groups: serious travellers, casual travellers, singular business owners, and varied business owners.
-        </p>
-        <p>
-            These personas helped build empathy for the people using the platform and provided a reference point throughout the design process. They also helped identify the different requirements the booking system would need to support across both travellers and tourism businesses.
-        </p>
-
-        <div class="slide-container">
-          <div class="slide slideWorksheet">
-            <img src="assets/images/img_pathfinder365_persona1.jpg" alt="All Personas">
-          </div>
-          <div class="slide slideWorksheet">
-            <img src="assets/images/img_pathfinder365_persona2.jpg" alt="Persona 1">
-          </div>
-          <div class="slide slideWorksheet">
-            <img src="assets/images/img_pathfinder365_persona3.jpg" alt="Persona 2">
-          </div>
-          <div class="slide slideWorksheet">
-            <img src="assets/images/img_pathfinder365_persona4.jpg" alt="Persona 3">
-          </div>
-          <div class="slide slideWorksheet">
-            <img src="assets/images/img_pathfinder365_persona5.jpg" alt="Persona 4">
-          </div>
-          <a class="slide-btn prev" onclick="plusSlides(-1, 0)">&#10094;</a>
-          <a class="slide-btn next" onclick="plusSlides(1, 0)">&#10095;</a>
-        </div>
-
-        <h3>Walkthroughs</h3>
-        <p>
-          I conducted walkthroughs by stepping through the platform from the perspective of each persona, considering their goals, needs, and potential pain points.
-        </p>
-        <p>
-          I reviewed key traveller, business, and admin workflows across both desktop and mobile layouts. This helped identify usability issues, inconsistencies, responsive design problems, and areas where the interface could better communicate what users could do next.
-        </p>
-        <p>
-            The walkthroughs resulted in a series of design recommendations that informed subsequent iterations of the product.
-        </p>
-
-        <h3>Technical Product Design</h3>
-        <p>
-          Because the booking system was being created from scratch, I considered the underlying product architecture alongside the interface. This included how experiences, availability, reservations, travellers, add-ons, payments, and business payouts would work together, as well as how temporary booking holds could work during checkout.
-        </p>
-
-        <h3>Exploring the Booking Flow</h3>
-        <p>
-            I used sketches to explore the overall booking experience and where it should fit within the existing website.
-        </p>
-        <img src="assets/images/img_pathfinder365_sketch.jpg" alt="Sketches" loading="lazy">
-
-        <p>The resulting flow became:</p>
-        <p>Experience → Add-ons → Schedule → Information → Suggestions → Checkout → Confirmation</p>
-
-        <h3>Concepts & Team Review</h3>
-        <p>
-          I presented early concepts to the team, discussed different approaches, and incorporated feedback into the selected direction. The concepts were then translated into detailed Figma designs.  
-        </p>
-
-        <h3>Figma Design</h3>
-        <p>
-            I developed the selected direction in Figma, refining the booking flow, page layouts, information hierarchy, scheduling, add-ons, traveller information, checkout, confirmation, and reservation management.   
-        </p>
-        <img src="assets/images/img_pathfinder365_figma1.jpg" alt="Figma 1" loading="lazy">
-        <img src="assets/images/img_pathfinder365_figma2.jpg" alt="Figma 2" loading="lazy">
-        <div class="btn-container">
-          <a href="https://www.figma.com/design/S0JxIPoQabuuxcEzEH00Pt/Booking-System?node-id=0-1&t=G4aSs8cDcyusfek3-1" target="_blank">
-            <button class="project-btn"></i>Prototype Link</button>
-          </a>
-        </div>
-
-        <h3>Figma Clickable Prototype</h3>
-        <p>
-          Once the booking flow and initial layouts were established, I translated the selected direction into a detailed clickable prototype.  
-        </p>
-        <p>
-            The prototype connected the key steps of the booking experience, allowing the team to review the flow as an interactive experience rather than as individual screens. I used it to refine navigation, information hierarchy, interactions, and the overall progression from discovering an experience through to completing a booking.
-        </p>
-        <p>
-            The clickable prototype also provided a shared reference point for discussing the design with the team and identifying areas that needed further refinement before development.
-        </p>
-        <div class="btn-container">
-          <a href="https://www.figma.com/proto/S0JxIPoQabuuxcEzEH00Pt/Booking-System?node-id=443-16717&t=mEsntzm2xX7Jz0eK-1&scaling=min-zoom&content-scaling=fixed&page-id=98%3A2627&starting-point-node-id=443%3A16717" target="_blank">
-            <button class="project-btn"></i>Mobile Link</button>
-          </a>
-        </div>
-        <div class="btn-container">
-          <a href="https://www.figma.com/proto/S0JxIPoQabuuxcEzEH00Pt/Booking-System?node-id=443-20238&t=Y6FORmvtwYoL4foS-1&scaling=contain&content-scaling=fixed&page-id=54%3A534" target="_blank">
-            <button class="project-btn"></i>Desktop Link</button>
-          </a>
-        </div>
-
-        <h3>Iteration</h3>
-        <p>
-            The process moved between research, competitive analysis, sketching, team review, Figma, technical planning, and development.
-        </p>
-        <p>
-            Because the booking system was being built from scratch, the interface and underlying architecture evolved together, with UX decisions influencing the data model, APIs, availability logic, and development requirements.
-        </p>
-
+      </nav>
+      <button type="button" class="menu-btn" aria-expanded="false" aria-controls="mobile-menu">Menu</button>
     </div>
+  </header>
 
-      <div class="project-container">
-        <h2>Final Design</h2>
-        <img src="assets/images/img_pathfinder365_final.jpg" alt="Final" loading="lazy">
-        <p>
-          The final design created a custom booking experience that guided travellers from discovering an experience through scheduling, add-ons, traveller information, payment, confirmation, and reservation management.
-        </p>
-        <p>
-          The interface kept the booking process straightforward while the underlying architecture supported the operational needs of different tourism businesses. I contributed to the full-stack implementation, translating the Figma designs into a working product while considering the technical requirements and architecture needed to support the experience.
-        </p>
-      </div>
-
-      <div class="project-container">
-        <h2>Reflection</h2>
-        <p>
-          This project strengthened my understanding of how UX, product strategy, and development influence one another. Working on the booking system from its earliest stages allowed me to move from research and exploration through design, technical planning, and implementation.
-        </p>
-        <p>
-          With additional development and user feedback, I would continue refining the booking flow and validating the experience with both travellers and tourism operators.
-        </p>
-      </div>
-      
-    </div>  
-
-    <!-- Footer section -->
-    <hr class="divider"></hr>
-    <footer class = "footer">
-      <a href="mailto:caila.robson-kullman@protonmail.com" target="_blank">
-        <img src="assets/icons/icon-email.svg" alt="Email" loading="lazy" class="socicon"/>
-      </a>
-      <a href="https://www.linkedin.com/in/caila-robson-kullman-72b5b3263/" target="_blank">
-        <img src="assets/icons/icon-linkedin.svg" alt="Linkedin" loading="lazy" class="socicon"/>
-      </a>
+  <!-- Mobile menu -->
+  <div class="mobile-menu" id="mobile-menu">
+    <nav aria-label="Mobile">
+      <ul class="bare">
+          <li><a class="mobile-menu__link" href="index.html" aria-current="page">Work</a></li>
+          <li><a class="mobile-menu__link" href="about.html">About</a></li>
+          <li><a class="mobile-menu__link" href="resume.html">Resume</a></li>
+          <li><a class="mobile-menu__link" href="contact.html">Contact</a></li>
+      </ul>
+    </nav>
+    <div class="mobile-menu__contact">
+      <a href="mailto:caila.robson-kullman@protonmail.com">caila.robson-kullman@protonmail.com</a>
+      <a href="https://www.linkedin.com/in/caila-robson-kullman-72b5b3263/" target="_blank" rel="noopener">LinkedIn ↗</a>
     </div>
-      <p>&copy; Caila Robson-Kullman</p>
-    </footer>
-    </section>
+  </div>
 
-    <!-- Scroll section -->
-    <i onclick="topFunction()" class="scroll-up" id="scroll-up">
-      <img src="assets/icons/icon-arrow-up.svg" class="socicon up-arrow" alt="scroll-up">
-    </i>
+  <main id="main" tabindex="-1">
 
-    <!-- Website scripts -->
-    <script src="assets/js/javascripts.js"></script>
-  </body>
+    <article style="--accent:#55633F;--tint:#E3E5D3">
+      <header class="cs-head">
+        <div class="wrap cs-head__inner">
+          <a class="text-link" style="font-size:14px;text-decoration:none" href="index.html#selected-work"><span aria-hidden="true">←</span> All work</a>
+          <div class="cs-head__meta">
+            <span class="num">02</span>
+            <span class="eyebrow" style="color:var(--ink-4)">2023 — 2024</span>
+          </div>
+          <h1>Pathfinder365</h1>
+          <div class="cs-head__row">
+            <p class="cs-head__subtitle">Creating a custom booking experience from the ground up.</p>
+            <ul class="bare pill-row" aria-label="Disciplines"><li class="pill pill--outline">Product Design</li><li class="pill pill--outline">UX/UI</li><li class="pill pill--outline">Full-Stack Development</li><li class="pill pill--outline">Tourism</li></ul>
+          </div>
+        </div>
+      </header>
+      <div class="cs-hero">
+        <div class="wrap"><img src="assets/images/img_pathfinder365.jpg" width="1890" height="1260" alt="Pathfinder365"></div>
+      </div>
+
+      <section class="wrap glance" aria-label="At a glance">
+        <div><p class="glance__v">0 → 1</p><p class="glance__d">A booking system designed where none existed</p></div>
+        <div><p class="glance__v">7</p><p class="glance__d">Steps in the traveller booking flow</p></div>
+        <div><p class="glance__v">Full-stack</p><p class="glance__d">From research and Figma through implementation</p></div>
+      </section>
+
+      <section class="wrap overview" aria-label="Overview">
+        <dl class="facts">
+          <dt>Role</dt>
+          <dd>Product Developer · UX/UI Designer</dd>
+          <dt>Company</dt>
+          <dd>Pathfinder365</dd>
+          <dt>Timeline</dt>
+          <dd>September 2023 – April 2024</dd>
+          <dt>Team</dt>
+          <dd><ul class="bare"><li>Product Developer</li><li>Full-Stack Developer</li><li>Full-Stack Developer / Team Lead</li><li>CEO</li></ul></dd>
+          <dt>Focus</dt>
+          <dd>UX Research · Product Design · Booking Systems · Full-Stack Development</dd>
+          <dt>Tools</dt>
+          <dd>Figma · Visual Studio Code</dd>
+          <dt>Technologies</dt>
+          <dd>TypeScript · Vue.js · Python · FastAPI · SQLAlchemy · Alembic · Docker · Quasar Framework · SQL</dd>
+        </dl>
+        <div class="overview__text">
+          <p class="eyebrow">Overview</p>
+          <p class="overview__lede">Pathfinder365 is a Saskatoon-based tourism startup focused on helping travellers discover local experiences. When I joined the team, there was no booking system. I researched existing tourism booking platforms, explored how a booking experience could fit into the existing website, sketched concepts, presented them to the team, translated the selected direction into Figma, and contributed to the technical planning and development of the system.</p>
+          <div class="body-copy">
+
+          </div>
+
+        </div>
+      </section>
+
+      <div class="wrap cs-body">
+        <nav class="toc" aria-label="Case study sections">
+          <p class="eyebrow eyebrow--sm c-muted">Contents</p>
+          <ol class="bare">
+            <li><a href="#sec-0"><span>01</span>My Contribution</a></li>
+            <li><a href="#sec-1"><span>02</span>Problem</a></li>
+            <li><a href="#sec-2"><span>03</span>Design Process</a></li>
+            <li><a href="#sec-3"><span>04</span>Final Design</a></li>
+            <li><a href="#sec-4"><span>05</span>Reflection</a></li>
+          </ol>
+        </nav>
+        <div class="cs-sections">
+
+        <section class="cs-section" id="sec-0" aria-labelledby="sec-h-0">
+          <div class="cs-section__head">
+            <span class="num">01</span>
+            <h2 id="sec-h-0">My Contribution</h2>
+          </div>
+          <p class="para">I worked across research, product design, technical planning, and development, specifically:</p>
+          <ul class="num-list">
+            <li><span aria-hidden="true">01</span><span>Researched existing booking platforms and patterns.</span></li>
+            <li><span aria-hidden="true">02</span><span>Defined where booking should fit within the product.</span></li>
+            <li><span aria-hidden="true">03</span><span>Developed and presented booking concepts.</span></li>
+            <li><span aria-hidden="true">04</span><span>Mapped booking flows and architecture.</span></li>
+            <li><span aria-hidden="true">05</span><span>Designed the experience in Figma.</span></li>
+            <li><span aria-hidden="true">06</span><span>Planned frontend, backend, API, and database requirements.</span></li>
+            <li><span aria-hidden="true">07</span><span>Contributed to full-stack implementation.</span></li>
+          </ul>
+        </section>
+
+        <section class="cs-section" id="sec-1" aria-labelledby="sec-h-1">
+          <div class="cs-section__head">
+            <span class="num">02</span>
+            <h2 id="sec-h-1">Problem</h2>
+          </div>
+          <blockquote class="hmw"><span class="hmw__mark" aria-hidden="true">“</span><p>How might we create a booking experience for a tourism platform when no booking system exists yet?</p></blockquote>
+          <p class="para">Pathfinder365 needed a way for travellers to move from discovering a tourism experience to completing a reservation.</p>
+          <p class="para">The system also needed to support the different booking requirements of tourism businesses, including availability, capacity, add-ons, ticket types, payments, cancellations, and rescheduling. The challenge was to create a simple booking experience for travellers while building a flexible product architecture that could support different tourism businesses.</p>
+        </section>
+
+        <section class="cs-section" id="sec-2" aria-labelledby="sec-h-2">
+          <div class="cs-section__head">
+            <span class="num">03</span>
+            <h2 id="sec-h-2">Design Process</h2>
+          </div>
+          <h3>Research</h3>
+          <p class="para">I began by reviewing the existing Pathfinder365 platform and researching established tourism booking services, including Checkfront, Peek Pro, and FareHarbor. I compared their booking flows, information architecture, availability, inventory, add-ons, checkout, cancellation, and rescheduling.</p>
+          <p class="para">I also explored how booking could fit naturally within Pathfinder365 rather than feeling like a separate product.</p>
+          <h3>Key Insights</h3>
+          <dl class="defs">
+            <div><dt>Simple experience, complex system</dt><dd>The traveller-facing experience needed to remain straightforward while supporting a flexible underlying system.</dd></div>
+            <div><dt>Different businesses, different inventory</dt><dd>Tourism businesses may need to manage everything from staff and equipment to activity capacity and multi-day reservations.</dd></div>
+            <div><dt>Booking should feel integrated</dt><dd>The experience needed to connect naturally to discovery, allowing travellers to move from finding an activity to reserving it without unnecessary friction.</dd></div>
+          </dl>
+          <p class="eyebrow label">What This Meant</p>
+          <p class="para">The booking system needed to hide operational complexity from travellers while giving businesses the flexibility to manage different experiences and inventory.</p>
+          <h3>Personas</h3>
+          <p class="para">To better understand the different needs, goals, and behaviours of Pathfinder365’s users, I created personas representing four key user groups: serious travellers, casual travellers, singular business owners, and varied business owners.</p>
+          <p class="para">These personas helped build empathy for the people using the platform and provided a reference point throughout the design process. They also helped identify the different requirements the booking system would need to support across both travellers and tourism businesses.</p>
+          <figure class="figure" data-gallery>
+            <div class="figure__frame">
+              <div data-slide><img src="assets/images/img_pathfinder365_persona1.jpg" width="2398" height="1346" alt="Overview of the four personas: serious traveller, casual traveller, singular business owner, and varied business owner" loading="lazy"></div>
+              <div data-slide hidden><img src="assets/images/img_pathfinder365_persona2.jpg" width="2396" height="1348" alt="Oliver, the serious traveller: personality, involvement in tourism, and quote" loading="lazy"></div>
+              <div data-slide hidden><img src="assets/images/img_pathfinder365_persona3.jpg" width="2394" height="1342" alt="Alice, the casual traveller: personality, involvement in tourism, and quote" loading="lazy"></div>
+              <div data-slide hidden><img src="assets/images/img_pathfinder365_persona4.jpg" width="2394" height="1344" alt="David, the singular business owner: personality, involvement in tourism, and quote" loading="lazy"></div>
+              <div data-slide hidden><img src="assets/images/img_pathfinder365_persona5.jpg" width="2394" height="1344" alt="Violet, the varied business owner: personality, involvement in tourism, and quote" loading="lazy"></div>
+            </div>
+            <div class="gallery__bar">
+              <figcaption data-caption aria-live="polite">Overview of the four personas: serious traveller, casual traveller, singular business owner, and varied business owner · 1 of 5</figcaption>
+              <div class="gallery__btns">
+                <button type="button" class="round-btn" data-prev aria-label="Previous image">←</button>
+                <button type="button" class="round-btn" data-next aria-label="Next image">→</button>
+              </div>
+            </div>
+          </figure>
+          <h3>Walkthroughs</h3>
+          <p class="para">I conducted walkthroughs by stepping through the platform from the perspective of each persona, considering their goals, needs, and potential pain points.</p>
+          <p class="para">I reviewed key traveller, business, and admin workflows across both desktop and mobile layouts. This helped identify usability issues, inconsistencies, responsive design problems, and areas where the interface could better communicate what users could do next.</p>
+          <p class="para">The walkthroughs resulted in a series of design recommendations that informed subsequent iterations of the product.</p>
+          <h3>Technical Product Design</h3>
+          <p class="para">Because the booking system was being created from scratch, I considered the underlying product architecture alongside the interface. This included how experiences, availability, reservations, travellers, add-ons, payments, and business payouts would work together, as well as how temporary booking holds could work during checkout.</p>
+          <h3>Exploring the Booking Flow</h3>
+          <p class="para">I used sketches to explore the overall booking experience and where it should fit within the existing website.</p>
+          <figure class="figure">
+            <div class="figure__frame"><img src="assets/images/img_pathfinder365_sketch.jpg" width="8669" height="2691" alt="Paper sketches exploring the booking flow and where it fits on the site" loading="lazy"></div>
+            <figcaption>Paper sketches exploring the booking flow and where it fits on the site</figcaption>
+          </figure>
+          <p class="para">The resulting flow became:</p>
+          <ol class="flow"><li><span class="flow__step"><span>01</span>Experience</span><span class="flow__arrow" aria-hidden="true">→</span></li><li><span class="flow__step"><span>02</span>Add-ons</span><span class="flow__arrow" aria-hidden="true">→</span></li><li><span class="flow__step"><span>03</span>Schedule</span><span class="flow__arrow" aria-hidden="true">→</span></li><li><span class="flow__step"><span>04</span>Information</span><span class="flow__arrow" aria-hidden="true">→</span></li><li><span class="flow__step"><span>05</span>Suggestions</span><span class="flow__arrow" aria-hidden="true">→</span></li><li><span class="flow__step"><span>06</span>Checkout</span><span class="flow__arrow" aria-hidden="true">→</span></li><li><span class="flow__step"><span>07</span>Confirmation</span></li></ol>
+          <h3>Concepts &amp; Team Review</h3>
+          <p class="para">I presented early concepts to the team, discussed different approaches, and incorporated feedback into the selected direction. The concepts were then translated into detailed Figma designs.</p>
+          <h3>Figma Design</h3>
+          <p class="para">I developed the selected direction in Figma, refining the booking flow, page layouts, information hierarchy, scheduling, add-ons, traveller information, checkout, confirmation, and reservation management.</p>
+          <figure class="figure">
+            <div class="figure__frame"><img src="assets/images/img_pathfinder365_figma1.jpg" width="2804" height="1220" alt="Figma mobile screens for the booking flow, part 1" loading="lazy"></div>
+            <figcaption>Figma mobile screens for the booking flow, part 1</figcaption>
+          </figure>
+          <figure class="figure">
+            <div class="figure__frame"><img src="assets/images/img_pathfinder365_figma2.jpg" width="2490" height="1312" alt="Figma mobile screens for the booking flow, part 2" loading="lazy"></div>
+            <figcaption>Figma mobile screens for the booking flow, part 2</figcaption>
+          </figure>
+          <div class="link-row"><a class="btn btn--ghost" href="https://www.figma.com/design/S0JxIPoQabuuxcEzEH00Pt/Booking-System?node-id=0-1&amp;t=G4aSs8cDcyusfek3-1" target="_blank" rel="noopener">Prototype Link <span aria-hidden="true">↗</span></a></div>
+          <h3>Figma Clickable Prototype</h3>
+          <p class="para">Once the booking flow and initial layouts were established, I translated the selected direction into a detailed clickable prototype.</p>
+          <p class="para">The prototype connected the key steps of the booking experience, allowing the team to review the flow as an interactive experience rather than as individual screens. I used it to refine navigation, information hierarchy, interactions, and the overall progression from discovering an experience through to completing a booking.</p>
+          <p class="para">The clickable prototype also provided a shared reference point for discussing the design with the team and identifying areas that needed further refinement before development.</p>
+          <div class="link-row"><a class="btn btn--ghost" href="https://www.figma.com/proto/S0JxIPoQabuuxcEzEH00Pt/Booking-System?node-id=443-16717&amp;t=mEsntzm2xX7Jz0eK-1&amp;scaling=min-zoom&amp;content-scaling=fixed&amp;page-id=98%3A2627&amp;starting-point-node-id=443%3A16717" target="_blank" rel="noopener">Mobile Link <span aria-hidden="true">↗</span></a><a class="btn btn--ghost" href="https://www.figma.com/proto/S0JxIPoQabuuxcEzEH00Pt/Booking-System?node-id=443-20238&amp;t=Y6FORmvtwYoL4foS-1&amp;scaling=contain&amp;content-scaling=fixed&amp;page-id=54%3A534" target="_blank" rel="noopener">Desktop Link <span aria-hidden="true">↗</span></a></div>
+          <h3>Iteration</h3>
+          <p class="para">The process moved between research, competitive analysis, sketching, team review, Figma, technical planning, and development.</p>
+          <p class="para">Because the booking system was being built from scratch, the interface and underlying architecture evolved together, with UX decisions influencing the data model, APIs, availability logic, and development requirements.</p>
+        </section>
+
+        <section class="cs-section" id="sec-3" aria-labelledby="sec-h-3">
+          <div class="cs-section__head">
+            <span class="num">04</span>
+            <h2 id="sec-h-3">Final Design</h2>
+          </div>
+          <figure class="figure">
+            <div class="figure__frame"><img src="assets/images/img_pathfinder365_final.jpg" width="1890" height="1260" alt="Final mobile booking flow: browsing an experience, viewing its details, and the booking confirmation" loading="lazy"></div>
+            <figcaption>Final mobile booking flow: browsing an experience, viewing its details, and the booking confirmation</figcaption>
+          </figure>
+          <p class="para">The final design created a custom booking experience that guided travellers from discovering an experience through scheduling, add-ons, traveller information, payment, confirmation, and reservation management.</p>
+          <p class="para">The interface kept the booking process straightforward while the underlying architecture supported the operational needs of different tourism businesses. I contributed to the full-stack implementation, translating the Figma designs into a working product while considering the technical requirements and architecture needed to support the experience.</p>
+        </section>
+
+        <section class="cs-section" id="sec-4" aria-labelledby="sec-h-4">
+          <div class="cs-section__head">
+            <span class="num">05</span>
+            <h2 id="sec-h-4">Reflection</h2>
+          </div>
+          <p class="para">This project strengthened my understanding of how UX, product strategy, and development influence one another. Working on the booking system from its earliest stages allowed me to move from research and exploration through design, technical planning, and implementation.</p>
+          <p class="para">With additional development and user feedback, I would continue refining the booking flow and validating the experience with both travellers and tourism operators.</p>
+        </section>
+        </div>
+      </div>
+
+      <a class="next-project" href="shared_spaces.html">
+        <div class="wrap next-project__inner">
+          <div>
+            <p class="eyebrow c-accent-soft" style="margin-bottom:16px">Next project · 03</p>
+            <p class="next-project__title">Shared Spaces</p>
+            <p class="next-project__summary">Used augmented reality to create more accessible and engaging art experiences.</p>
+          </div>
+          <span class="next-project__arrow" aria-hidden="true">→</span>
+        </div>
+      </a>
+    </article>
+
+  </main>
+
+  <!-- Footer -->
+  <footer class="site-footer">
+    <div class="wrap site-footer__inner">
+      <span class="site-footer__name">Caila Robson-Kullman</span>
+      <nav aria-label="Footer">
+        <a href="mailto:caila.robson-kullman@protonmail.com">Email</a>
+        <a href="https://www.linkedin.com/in/caila-robson-kullman-72b5b3263/" target="_blank" rel="noopener">LinkedIn ↗</a>
+        <a href="assets/files/Caila_Robson-Kullman_Resume.pdf" target="_blank" rel="noopener">Resume PDF ↗</a>
+        <a href="#main" data-top>Back to top ↑</a>
+      </nav>
+      <small>&copy; Caila Robson-Kullman · Saskatoon, SK</small>
+    </div>
+  </footer>
+</div>
+
+<script src="assets/js/javascripts.js" defer></script>
+</body>
 </html>

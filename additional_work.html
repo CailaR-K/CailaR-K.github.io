@@ -1,107 +1,133 @@
 <!DOCTYPE html>
 <html lang="en">
-  <head>
-    <!-- Required meta tags -->
-    <meta charset="utf-8">
-    <meta http-equiv="X-UA-Compatible" content="IE=edge">
-    <meta content="width=device-width, initial-scale=1" name="viewport">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Additional Work — Caila Robson-Kullman</title>
+  <meta name="description" content="Smaller projects by Caila Robson-Kullman exploring product design, game design, and development.">
 
-    <!-- CSS Styles -->
-    <link type="text/css" rel="stylesheet" href="assets/css/styles.css"/>
+  <!-- Fonts -->
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Instrument+Sans:wght@400;500;600&amp;family=Newsreader:ital,opsz,wght@0,6..72,300;0,6..72,400;0,6..72,500;1,6..72,300;1,6..72,400&amp;display=swap">
 
-    <!-- Favicons -->
-    <link rel="apple-touch-icon" sizes="180x180" href="assets/icons/icon-crk-large.png?"/>
-    <link rel="icon" type="image/png" sizes="32x32" href="assets/icons/icon-crk-small.png?"/>
+  <!-- Styles -->
+  <link rel="stylesheet" href="assets/css/styles.css">
 
-    <title>Caila Robson-Kullman's Portfolio</title>
-  </head>
+  <!-- Favicons -->
+  <link rel="apple-touch-icon" sizes="180x180" href="assets/icons/icon-crk-large.png">
+  <link rel="icon" type="image/png" sizes="32x32" href="assets/icons/icon-crk-small.png">
+</head>
 
-  <body>
-    <!-- Navbar -->
-    <nav>
-      <a href="index.html" class="nav-link"><h2>Caila Robson-Kullman</h2></a>
-      <ul class="navigation">          
-        <li><a href="index.html" class="nav-link selected">Work</a></li>
-        <li><a href="about.html" class="nav-link">About</a></li>
-        <li><a href="assets/files/Caila_Robson-Kullman_Resume.pdf" class="nav-link" target="_blank">Resume</a></li>
-        <li><a href="contact.html" class="nav-link">Contact</a></li>
-      </ul>
-      <!-- hamburger menu (hide nav menu on small screens) -->
-      <button class="burger-menu" id="burger-menu">
-        <img src="assets/icons/icon-burger-menu.svg" class="bars" alt="burger-menu">
-      </button>
-    </nav>
-    
-    <!-- Additional Work Section -->
-    <section class="additional_work" id="additional_work">
-      <div class="additional_work-container">
-        <h2>Additional Work</h2>
-        <p>Smaller projects exploring product design, game design, and development.</p>
-      </div>
-    </section>
+<body>
+<div class="page">
+  <a class="skip" href="#main">Skip to content</a>
 
-    <!-- Additional Work Project section -->
-    <section class="projects" id="projects">
-      <div class="projects-container">
-        <a href="iwetmyplants.html">
-          <img src="assets/images/img_i_wet_my_plants.jpg" class="projects-image" alt="I Wet My Plants App" loading="lazy">
-          <div class="projects-overlay">
-          </div>
-          <div class="projects-text">
-            <h3>I Wet My Plants</h3>
-            <p class="projects-bold">Product Design · UX/UI · Front-End Development</p>
-            <p>Made plant care easier to understand, manage, and maintain for individuals and businesses.</p>
-          </div>
-        </a>
-      </div>
-
-      <div class="projects-container">
-        <a href="e.x.o..html">
-          <img src="assets/images/img_e.x.o..jpg" class="projects-image" alt="E.X.O." loading="lazy">
-          <div class="projects-overlay">
-          </div>
-          <div class="projects-text">
-            <h3>E.X.O.</h3>
-            <p class="projects-bold">Game Design · Development · Testing</p>
-            <p>Designed an engaging game that blends combat and farming mechanics.</p>
-          </div>
-        </a>
-      </div>
-    
-      <div class="projects-container">
-        <a href="space_pirates.html">
-          <img src="assets/images/img_space_pirates.jpg" class="projects-image" alt="Space Pirates" loading="lazy">
-          <div class="projects-overlay">
-          </div>
-          <div class="projects-text">
-            <h3>Space Pirates</h3>
-            <p class="projects-bold">Game Design · Development · Reward System</p>
-            <p>Built a dungeon-crawler that combines exploration and progression with systems designed to help players succeed.</p>
-          </div>
-        </a>
-      </div>
-    </section>
-
-    <!-- Footer section -->
-    <hr class="divider"></hr>
-    <footer class = "footer">
-      <a href="mailto:caila.robson-kullman@protonmail.com" target="_blank">
-        <img src="assets/icons/icon-email.svg" alt="Email" loading="lazy" class="socicon"/>
+  <!-- Header -->
+  <header class="site-header">
+    <div class="wrap site-header__inner">
+      <a class="brand" href="index.html">
+        <span class="brand__name">Caila Robson-Kullman</span>
+        <span class="brand__role">UX &amp; Product Designer</span>
       </a>
-      <a href="https://www.linkedin.com/in/caila-robson-kullman-72b5b3263/" target="_blank">
-        <img src="assets/icons/icon-linkedin.svg" alt="Linkedin" loading="lazy" class="socicon"/>
-      </a>
+      <nav class="nav-desktop" aria-label="Primary">
+        <ul class="bare">
+          <li><a class="nav-link" href="index.html" aria-current="page">Work</a></li>
+          <li><a class="nav-link" href="about.html">About</a></li>
+          <li><a class="nav-link" href="resume.html">Resume</a></li>
+          <li><a class="nav-link" href="contact.html">Contact</a></li>
+        </ul>
+      </nav>
+      <button type="button" class="menu-btn" aria-expanded="false" aria-controls="mobile-menu">Menu</button>
     </div>
-      <p>&copy; Caila Robson-Kullman</p>
-    </footer>
+  </header>
+
+  <!-- Mobile menu -->
+  <div class="mobile-menu" id="mobile-menu">
+    <nav aria-label="Mobile">
+      <ul class="bare">
+          <li><a class="mobile-menu__link" href="index.html" aria-current="page">Work</a></li>
+          <li><a class="mobile-menu__link" href="about.html">About</a></li>
+          <li><a class="mobile-menu__link" href="resume.html">Resume</a></li>
+          <li><a class="mobile-menu__link" href="contact.html">Contact</a></li>
+      </ul>
+    </nav>
+    <div class="mobile-menu__contact">
+      <a href="mailto:caila.robson-kullman@protonmail.com">caila.robson-kullman@protonmail.com</a>
+      <a href="https://www.linkedin.com/in/caila-robson-kullman-72b5b3263/" target="_blank" rel="noopener">LinkedIn ↗</a>
+    </div>
+  </div>
+
+  <main id="main" tabindex="-1">
+
+    <section class="wrap intro">
+      <p class="eyebrow">Work</p>
+      <h1 class="display">Additional Work</h1>
+      <p class="lede" style="margin-top:clamp(28px,4vw,48px);max-width:30ch">Smaller projects exploring product design, game design, and development.</p>
     </section>
 
-    <!-- Scroll section -->
-    <i onclick="topFunction()" class="scroll-up" id="scroll-up">
-      <img src="assets/icons/icon-arrow-up.svg" class="socicon up-arrow" alt="scroll-up">
-    </i>
+    <section class="wrap section section--last" aria-label="Additional projects">
+      <div class="card-grid">
+        <a class="card" href="i_wet_my_plants.html" style="--accent:#6E5A2E;--tint:#ECE3CC">
+          <div class="card__media lift"><img src="assets/images/img_i_wet_my_plants.jpg" width="1890" height="1326" alt="" loading="lazy"></div>
+          <div class="card__title">
+            <h3>I Wet My Plants</h3>
+            <span class="num">05</span>
+          </div>
+          <p class="card-tags">Product Design · UX/UI · Front-End Development</p>
+          <p class="card__summary">Made plant care easier to understand, manage, and maintain for individuals and businesses.</p>
+        </a>
 
-    <!-- Website scripts -->
-    <script src="assets/js/javascripts.js"></script>
-  </body>
+        <a class="card" href="e.x.o..html" style="--accent:#4B5A4F;--tint:#DFE3DA">
+          <div class="card__media lift"><img src="assets/images/img_e.x.o..jpg" width="1890" height="1326" alt="" loading="lazy"></div>
+          <div class="card__title">
+            <h3>E.X.O.</h3>
+            <span class="num">06</span>
+          </div>
+          <p class="card-tags">Game Design · Development · Testing</p>
+          <p class="card__summary">Designed an engaging game that blends combat and farming mechanics.</p>
+        </a>
+
+        <a class="card" href="space_pirates.html" style="--accent:#4A4E63;--tint:#DFE0E5">
+          <div class="card__media lift"><img src="assets/images/img_space_pirates.jpg" width="1890" height="1326" alt="" loading="lazy"></div>
+          <div class="card__title">
+            <h3>Space Pirates</h3>
+            <span class="num">07</span>
+          </div>
+          <p class="card-tags">Game Design · Development · Reward System</p>
+          <p class="card__summary">Built a dungeon-crawler that combines exploration and progression with systems designed to help players succeed.</p>
+        </a>
+      </div>
+      <p style="margin-top:clamp(48px,6vw,80px)"><a class="text-link" href="index.html#selected-work"><span aria-hidden="true">←</span> Back to selected work</a></p>
+    </section>
+
+    <!-- Let's Connect -->
+    <section class="band" aria-labelledby="connect-h">
+      <div class="wrap band__inner">
+        <div>
+          <h2 id="connect-h" class="eyebrow c-accent-soft" style="margin-bottom:18px">Let's Connect</h2>
+          <p class="band__statement">Have a project, opportunity, or problem worth solving?</p>
+        </div>
+        <a class="btn btn--light" href="contact.html">Get in touch <span aria-hidden="true">→</span></a>
+      </div>
+    </section>
+  </main>
+
+  <!-- Footer -->
+  <footer class="site-footer">
+    <div class="wrap site-footer__inner">
+      <span class="site-footer__name">Caila Robson-Kullman</span>
+      <nav aria-label="Footer">
+        <a href="mailto:caila.robson-kullman@protonmail.com">Email</a>
+        <a href="https://www.linkedin.com/in/caila-robson-kullman-72b5b3263/" target="_blank" rel="noopener">LinkedIn ↗</a>
+        <a href="assets/files/Caila_Robson-Kullman_Resume.pdf" target="_blank" rel="noopener">Resume PDF ↗</a>
+        <a href="#main" data-top>Back to top ↑</a>
+      </nav>
+      <small>&copy; Caila Robson-Kullman · Saskatoon, SK</small>
+    </div>
+  </footer>
+</div>
+
+<script src="assets/js/javascripts.js" defer></script>
+</body>
 </html>

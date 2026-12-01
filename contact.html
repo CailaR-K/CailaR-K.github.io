@@ -1,90 +1,121 @@
 <!DOCTYPE html>
 <html lang="en">
-  <head>
-    <!-- Required meta tags -->
-    <meta charset="utf-8">
-    <meta http-equiv="X-UA-Compatible" content="IE=edge">
-    <meta content="width=device-width, initial-scale=1.0" name="viewport">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Contact — Caila Robson-Kullman</title>
+  <meta name="description" content="Get in touch with Caila Robson-Kullman about UX and Product Design opportunities.">
 
-    <!-- CSS Styles -->
-    <link rel="stylesheet" href="assets/css/styles.css"/>
+  <!-- Fonts -->
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Instrument+Sans:wght@400;500;600&amp;family=Newsreader:ital,opsz,wght@0,6..72,300;0,6..72,400;0,6..72,500;1,6..72,300;1,6..72,400&amp;display=swap">
 
-    <!-- Favicons -->
-    <link rel="apple-touch-icon" sizes="180x180" href="assets/icons/icon-crk-large.png?"/>
-    <link rel="icon" type="image/png" sizes="32x32" href="assets/icons/icon-crk-small.png?"/>
+  <!-- Styles -->
+  <link rel="stylesheet" href="assets/css/styles.css">
 
-    <title>Caila Robson-Kullman's Portfolio</title>
-  </head>
+  <!-- Favicons -->
+  <link rel="apple-touch-icon" sizes="180x180" href="assets/icons/icon-crk-large.png">
+  <link rel="icon" type="image/png" sizes="32x32" href="assets/icons/icon-crk-small.png">
+</head>
 
-  <body>
-    <!-- Navbar -->
-    <nav>
-      <a href="index.html" class="nav-link"><h2>Caila Robson-Kullman</h2></a>
-      <ul class="navigation">          
-        <li><a href="index.html" class="nav-link">Work</a></li>
-        <li><a href="about.html" class="nav-link">About</a></li>
-        <li><a href="assets/files/Caila_Robson-Kullman_Resume.pdf" class="nav-link" target="_blank">Resume</a></li>
-        <li><a href="contact.html" class="nav-link selected">Contact</a></li>
-      </ul>
-      <!-- hamburger menu (hide nav menu on small screens) -->
-      <button class="burger-menu" id="burger-menu">
-        <img src="assets/icons/icon-burger-menu.svg" class="bars" alt="burger-menu">
-      </button>
-    </nav>
+<body>
+<div class="page">
+  <a class="skip" href="#main">Skip to content</a>
 
-    <!-- Contact Section -->
-    <section class="contact" id="contact">
-      <div class="contact-container">
-        <h2>Let's Make Something Thoughtful.</h2>
-        <p class="contact-text">Whether you're looking for a UX or Product Designer, want to talk about a project, or simply have an interesting problem to discuss, I would love to hear from you.</p>
-        <p>I am always interested in opportunities to learn, collaborate, and create better digital experiences.</p>
-      </div>
-
-      <div class="contact-container">
-        <h3>Get In Touch</h3>
-        <p><span class="contact-bold">Email</span></p>
-        <p class="contact-text"><a href="mailto:caila.robson-kullman@protonmail.com">caila.robson-kullman@protonmail.com →</a></p>
-        <p><span class="contact-bold">LinkedIn</span></p>
-        <p><a href="https://www.linkedin.com/in/caila-robson-kullman" target="_blank">Connect with me on LinkedIn →</a></p>
-      </div>
-      
-      <div class="contact-container">
-        <img class="contact-img" src="assets/images/img_portrait_short_hair.jpg" alt="Portrait of me"/>
-        <h3>Looking For A Designer?</h3>
-        <p>I'm interested in opportunities involving:</p>
-        <ul class="contact-text">
-          <li>UX & Product Design</li>
-          <li>UX Research</li>
-          <li>Interaction Design</li>
-          <li>UI Design</li>
-          <li>Prototyping</li>
-          <li>Usability Testing</li>
-          <li>Design Systems</li>
+  <!-- Header -->
+  <header class="site-header">
+    <div class="wrap site-header__inner">
+      <a class="brand" href="index.html">
+        <span class="brand__name">Caila Robson-Kullman</span>
+        <span class="brand__role">UX &amp; Product Designer</span>
+      </a>
+      <nav class="nav-desktop" aria-label="Primary">
+        <ul class="bare">
+          <li><a class="nav-link" href="index.html">Work</a></li>
+          <li><a class="nav-link" href="about.html">About</a></li>
+          <li><a class="nav-link" href="resume.html">Resume</a></li>
+          <li><a class="nav-link" href="contact.html" aria-current="page">Contact</a></li>
         </ul>
-        <p class="about-bottom">I'm particularly interested in teams that value curiosity, collaboration, thoughtful design, and continuous learning.</p>
+      </nav>
+      <button type="button" class="menu-btn" aria-expanded="false" aria-controls="mobile-menu">Menu</button>
+    </div>
+  </header>
+
+  <!-- Mobile menu -->
+  <div class="mobile-menu" id="mobile-menu">
+    <nav aria-label="Mobile">
+      <ul class="bare">
+          <li><a class="mobile-menu__link" href="index.html">Work</a></li>
+          <li><a class="mobile-menu__link" href="about.html">About</a></li>
+          <li><a class="mobile-menu__link" href="resume.html">Resume</a></li>
+          <li><a class="mobile-menu__link" href="contact.html" aria-current="page">Contact</a></li>
+      </ul>
+    </nav>
+    <div class="mobile-menu__contact">
+      <a href="mailto:caila.robson-kullman@protonmail.com">caila.robson-kullman@protonmail.com</a>
+      <a href="https://www.linkedin.com/in/caila-robson-kullman-72b5b3263/" target="_blank" rel="noopener">LinkedIn ↗</a>
+    </div>
+  </div>
+
+  <main id="main" tabindex="-1">
+
+    <section class="wrap intro intro--split">
+      <div class="intro__text" style="flex-basis:560px">
+        <p class="eyebrow">Contact</p>
+        <h1 class="display" style="font-size:clamp(48px,7.6vw,112px);line-height:.95;letter-spacing:-.035em;max-width:12ch">Let's Make Something <em>Thoughtful.</em></h1>
+        <div class="body-copy" style="margin-top:clamp(28px,4vw,48px);max-width:52ch">
+          <p style="font-size:18px;line-height:1.65">Whether you're looking for a UX or Product Designer, want to talk about a project, or simply have an interesting problem to discuss, I would love to hear from you.</p>
+          <p style="font-size:18px;line-height:1.65">I am always interested in opportunities to learn, collaborate, and create better digital experiences.</p>
+        </div>
+      </div>
+      <div class="intro__media" style="flex-basis:340px;min-width:220px;max-width:400px">
+        <div class="portrait"><img src="assets/images/img_portrait_short_hair.jpg" width="4032" height="3024" alt="Portrait of Caila"></div>
       </div>
     </section>
 
-    <!-- Footer section -->
-    <hr class="divider"></hr>
-    <footer class = "footer">
-      <a href="mailto:caila.robson-kullman@protonmail.com" target="_blank">
-        <img src="assets/icons/icon-email.svg" alt="Email" loading="lazy" class="socicon"/>
-      </a>
-      <a href="https://www.linkedin.com/in/caila-robson-kullman-72b5b3263/" target="_blank">
-        <img src="assets/icons/icon-linkedin.svg" alt="Linkedin" loading="lazy" class="socicon"/>
-      </a>
-    </div>
-      <p>&copy; Caila Robson-Kullman</p>
-    </footer>
+    <section class="wrap" style="padding-top:clamp(56px,7vw,104px)" aria-labelledby="git-h">
+      <h2 id="git-h" class="eyebrow" style="padding-top:18px;border-top:1px solid var(--ink)">Get In Touch</h2>
+      <ul class="bare contact-list">
+        <li><a class="contact-row" href="mailto:caila.robson-kullman@protonmail.com"><span class="eyebrow contact-row__label">Email</span><span class="contact-row__value">caila.robson-kullman@protonmail.com</span><span class="contact-row__arrow" aria-hidden="true">→</span></a></li>
+        <li><a class="contact-row" href="https://www.linkedin.com/in/caila-robson-kullman-72b5b3263/" target="_blank" rel="noopener"><span class="eyebrow contact-row__label">LinkedIn</span><span class="contact-row__value">Connect with me on LinkedIn</span><span class="contact-row__arrow" aria-hidden="true">↗</span></a></li>
+      </ul>
     </section>
 
-    <!-- Scroll section -->
-    <i onclick="topFunction()" class="scroll-up" id="scroll-up">
-      <img src="assets/icons/icon-arrow-up.svg" class="socicon up-arrow" alt="scroll-up">
-    </i>
+    <section class="wrap section section--last split" aria-labelledby="lfd-h">
+      <h2 id="lfd-h" class="h-section split__aside">Looking For A Designer?</h2>
+      <div class="split__main">
+        <p style="margin-bottom:18px;font-size:17px;line-height:1.7">I'm interested in opportunities involving:</p>
+        <ul class="bare pill-row" style="margin-bottom:28px">
+          <li class="pill" style="padding:10px 18px;font-size:15px">UX &amp; Product Design</li>
+          <li class="pill" style="padding:10px 18px;font-size:15px">UX Research</li>
+          <li class="pill" style="padding:10px 18px;font-size:15px">Interaction Design</li>
+          <li class="pill" style="padding:10px 18px;font-size:15px">UI Design</li>
+          <li class="pill" style="padding:10px 18px;font-size:15px">Prototyping</li>
+          <li class="pill" style="padding:10px 18px;font-size:15px">Usability Testing</li>
+          <li class="pill" style="padding:10px 18px;font-size:15px">Design Systems</li>
+        </ul>
+        <p class="cs-head__subtitle" style="max-width:none">I'm particularly interested in teams that value curiosity, collaboration, thoughtful design, and continuous learning.</p>
+      </div>
+    </section>
 
-    <!-- Website scripts -->
-    <script src="assets/js/javascripts.js"></script>
-  </body>
+  </main>
+
+  <!-- Footer -->
+  <footer class="site-footer">
+    <div class="wrap site-footer__inner">
+      <span class="site-footer__name">Caila Robson-Kullman</span>
+      <nav aria-label="Footer">
+        <a href="mailto:caila.robson-kullman@protonmail.com">Email</a>
+        <a href="https://www.linkedin.com/in/caila-robson-kullman-72b5b3263/" target="_blank" rel="noopener">LinkedIn ↗</a>
+        <a href="assets/files/Caila_Robson-Kullman_Resume.pdf" target="_blank" rel="noopener">Resume PDF ↗</a>
+        <a href="#main" data-top>Back to top ↑</a>
+      </nav>
+      <small>&copy; Caila Robson-Kullman · Saskatoon, SK</small>
+    </div>
+  </footer>
+</div>
+
+<script src="assets/js/javascripts.js" defer></script>
+</body>
 </html>

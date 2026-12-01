@@ -1,118 +1,191 @@
 <!DOCTYPE html>
 <html lang="en">
-  <head>
-    <!-- Required meta tags -->
-    <meta charset="utf-8">
-    <meta http-equiv="X-UA-Compatible" content="IE=edge">
-    <meta content="width=device-width, initial-scale=1.0" name="viewport">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>E.X.O. — Caila Robson-Kullman</title>
+  <meta name="description" content="Designing an engaging game that blends combat and farming mechanics.">
 
-    <!-- CSS Styles -->
-    <link rel="stylesheet" href="assets/css/styles.css"/>
+  <!-- Fonts -->
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Instrument+Sans:wght@400;500;600&amp;family=Newsreader:ital,opsz,wght@0,6..72,300;0,6..72,400;0,6..72,500;1,6..72,300;1,6..72,400&amp;display=swap">
 
-    <!-- Favicons -->
-    <link rel="apple-touch-icon" sizes="180x180" href="assets/icons/icon-crk-large.png?"/>
-    <link rel="icon" type="image/png" sizes="32x32" href="assets/icons/icon-crk-small.png?"/>
+  <!-- Styles -->
+  <link rel="stylesheet" href="assets/css/styles.css">
 
-    <title>Caila Robson-Kullman's Portfolio</title>
-  </head>
+  <!-- Favicons -->
+  <link rel="apple-touch-icon" sizes="180x180" href="assets/icons/icon-crk-large.png">
+  <link rel="icon" type="image/png" sizes="32x32" href="assets/icons/icon-crk-small.png">
+</head>
 
-  <body>
-    <!-- Navbar -->
-    <nav>
-      <a href="index.html" class="nav-link"><h2>Caila Robson-Kullman</h2></a>
-      <ul class="navigation">          
-        <li><a href="index.html" class="nav-link selected">Work</a></li>
-        <li><a href="about.html" class="nav-link">About</a></li>
-        <li><a href="assets/files/Caila_Robson-Kullman_Resume.pdf" class="nav-link" target="_blank">Resume</a></li>
-        <li><a href="contact.html" class="nav-link">Contact</a></li>
+<body>
+<div class="page">
+  <a class="skip" href="#main">Skip to content</a>
+
+  <!-- Header -->
+  <header class="site-header">
+    <div class="wrap site-header__inner">
+      <a class="brand" href="index.html">
+        <span class="brand__name">Caila Robson-Kullman</span>
+        <span class="brand__role">UX &amp; Product Designer</span>
+      </a>
+      <nav class="nav-desktop" aria-label="Primary">
+        <ul class="bare">
+          <li><a class="nav-link" href="index.html" aria-current="page">Work</a></li>
+          <li><a class="nav-link" href="about.html">About</a></li>
+          <li><a class="nav-link" href="resume.html">Resume</a></li>
+          <li><a class="nav-link" href="contact.html">Contact</a></li>
+        </ul>
+      </nav>
+      <button type="button" class="menu-btn" aria-expanded="false" aria-controls="mobile-menu">Menu</button>
+    </div>
+  </header>
+
+  <!-- Mobile menu -->
+  <div class="mobile-menu" id="mobile-menu">
+    <nav aria-label="Mobile">
+      <ul class="bare">
+          <li><a class="mobile-menu__link" href="index.html" aria-current="page">Work</a></li>
+          <li><a class="mobile-menu__link" href="about.html">About</a></li>
+          <li><a class="mobile-menu__link" href="resume.html">Resume</a></li>
+          <li><a class="mobile-menu__link" href="contact.html">Contact</a></li>
       </ul>
-      <!-- hamburger menu (hide nav menu on small screens) -->
-      <button class="burger-menu" id="burger-menu">
-        <img src="assets/icons/icon-burger-menu.svg" class="bars" alt="burger-menu">
-      </button>
     </nav>
+    <div class="mobile-menu__contact">
+      <a href="mailto:caila.robson-kullman@protonmail.com">caila.robson-kullman@protonmail.com</a>
+      <a href="https://www.linkedin.com/in/caila-robson-kullman-72b5b3263/" target="_blank" rel="noopener">LinkedIn ↗</a>
+    </div>
+  </div>
 
-    <!-- Section -->
-    <div id="project" class="project">
-      <div class="project-header">
-        <h1>E.X.O.</h1>
-        <p class="project-bold">Game Design · Development · Testing</p>
-        <p>Designing an engaging game that blends combat and farming mechanics.</p>
+  <main id="main" tabindex="-1">
+
+    <article style="--accent:#4B5A4F;--tint:#DFE3DA">
+      <header class="cs-head">
+        <div class="wrap cs-head__inner">
+          <a class="text-link" style="font-size:14px;text-decoration:none" href="additional_work.html"><span aria-hidden="true">←</span> Additional work</a>
+          <div class="cs-head__meta">
+            <span class="num">06</span>
+            <span class="eyebrow" style="color:var(--ink-4)">Academic · 3 months</span>
+          </div>
+          <h1>E.X.O.</h1>
+          <div class="cs-head__row">
+            <p class="cs-head__subtitle">Designing an engaging game that blends combat and farming mechanics.</p>
+            <ul class="bare pill-row" aria-label="Disciplines"><li class="pill pill--outline">Game Design</li><li class="pill pill--outline">Development</li><li class="pill pill--outline">Testing</li></ul>
+          </div>
+        </div>
+      </header>
+      <div class="cs-hero">
+        <div class="wrap"><img src="assets/images/img_e.x.o..jpg" width="1890" height="1326" alt="E.X.O."></div>
       </div>
-      <img src="assets/images/img_e.x.o..jpg" alt="E.X.O.">
 
-      <div class="project-container">
-        <div class="project-details">
-          <p><span class="project-bold">Role</span></p>
-          <p>Test Lead · Game Designer</p>
-          <p><span class="project-bold">Context</span></p>
-          <p>University of Saskatchewan — Academic Project</p>
-          <p><span class="project-bold">Timeline</span></p>
-          <p>3 months</p>
-          <p><span class="project-bold">Focus</span></p>
-          <p>Game UX · Quality Assurance · Gameplay Testing · Game Design · Systems Design</p>
-          <p><span class="project-bold">Tools</span></p>
-          <p>Unity · Unity Analytics · Visual Studio Code</p>
-          <p><span class="project-bold">Technology</span></p>
-          <p>C#</p>
+
+      <section class="wrap overview" aria-label="Overview">
+        <dl class="facts">
+          <dt>Role</dt>
+          <dd>Test Lead · Game Designer</dd>
+          <dt>Context</dt>
+          <dd>University of Saskatchewan — Academic Project</dd>
+          <dt>Timeline</dt>
+          <dd>3 months</dd>
+          <dt>Focus</dt>
+          <dd>Game UX · Quality Assurance · Gameplay Testing · Game Design · Systems Design</dd>
+          <dt>Tools</dt>
+          <dd>Unity · Unity Analytics · Visual Studio Code</dd>
+          <dt>Technology</dt>
+          <dd>C#</dd>
+        </dl>
+        <div class="overview__text">
+          <p class="eyebrow">Overview</p>
+          <p class="overview__lede">E.X.O. is a third-person farming combat game about a xenobotanist tasked with restoring the natural ecosystem of a distant wasteland planet. Working for E.X.O. Corp, players must plant and cultivate new life while defending the growing ecosystem from eldritch creatures that have made the planet their home.</p>
+          <div class="body-copy">
+            <p>The game combines farming and combat into a connected gameplay loop, requiring players to balance growing the ecosystem with defending it from threats. The project explored how players learn and interact with multiple systems, how feedback supports decision-making, and how progression can connect different gameplay activities.</p>
+            <p>Developed over three months by a ten-member team, the project followed an iterative development process that included a project pitch, asset and requirements documentation, weekly sprint reviews, and prototype, alpha, beta, and final product demonstrations.</p>
+          </div>
+
+        </div>
+      </section>
+
+      <div class="wrap cs-body">
+        <nav class="toc" aria-label="Case study sections">
+          <p class="eyebrow eyebrow--sm c-muted">Contents</p>
+          <ol class="bare">
+            <li><a href="#sec-0"><span>01</span>Contributions</a></li>
+            <li><a href="#sec-1"><span>02</span>Play Our Game</a></li>
+          </ol>
+        </nav>
+        <div class="cs-sections">
+
+        <section class="cs-section" id="sec-0" aria-labelledby="sec-h-0">
+          <div class="cs-section__head">
+            <span class="num">01</span>
+            <h2 id="sec-h-0">Contributions</h2>
+          </div>
+          <p class="para">As Test Lead, I focused on implementing unit and functionality testing with players, analysing Unity Analytics, identifying and recommending bug resolutions, and balancing gameplay features. I also contributed to game design and lead meetings, coded day-night cycles, 3D and 2D lighting systems, and UI elements, prepared project reports, and participated in the final demonstration.</p>
+          <h3>Start Menu</h3>
+          <figure class="figure">
+            <div class="figure__frame"><img src="assets/images/img_e.x.o._menu.jpg" width="1890" height="1063" alt="E.X.O. start menu showing the game's title and characters" loading="lazy"></div>
+            <figcaption>E.X.O. start menu showing the game's title and characters</figcaption>
+          </figure>
+          <h3>Day Play</h3>
+          <figure class="figure">
+            <div class="figure__frame"><img src="assets/images/img_e.x.o._day.jpg" width="1890" height="1057" alt="Daytime gameplay on the planet's surface, with the tool bar and score" loading="lazy"></div>
+            <figcaption>Daytime gameplay on the planet's surface, with the tool bar and score</figcaption>
+          </figure>
+          <h3>Night Play</h3>
+          <figure class="figure">
+            <div class="figure__frame"><img src="assets/images/img_e.x.o._night.jpg" width="1890" height="1061" alt="Nighttime gameplay, showing the day-night cycle and lighting system" loading="lazy"></div>
+            <figcaption>Nighttime gameplay, showing the day-night cycle and lighting system</figcaption>
+          </figure>
+          <h3>Status Check</h3>
+          <figure class="figure">
+            <div class="figure__frame"><img src="assets/images/img_e.x.o._status.jpg" width="1890" height="1060" alt="End-of-day employee status report: monsters killed, money earned, and score" loading="lazy"></div>
+            <figcaption>End-of-day employee status report: monsters killed, money earned, and score</figcaption>
+          </figure>
+        </section>
+
+        <section class="cs-section" id="sec-1" aria-labelledby="sec-h-1">
+          <div class="cs-section__head">
+            <span class="num">02</span>
+            <h2 id="sec-h-1">Play Our Game</h2>
+          </div>
+          <div class="itch">
+            <iframe src="https://itch.io/embed/1506858" title="E.X.O. by CailaR-K" loading="lazy"><a href="https://cailar-k.itch.io/exo">E.X.O. by CailaR-K</a></iframe>
+            <a class="btn btn--dark" href="https://cailar-k.itch.io/exo" target="_blank" rel="noopener">Play on itch.io <span aria-hidden="true">↗</span></a>
+          </div>
+        </section>
         </div>
       </div>
 
-      <div class="project-container">
-        <p>
-          E.X.O. is a third-person farming combat game about a xenobotanist tasked with restoring the natural ecosystem of a distant wasteland planet. Working for E.X.O. Corp, players must plant and cultivate new life while defending the growing ecosystem from eldritch creatures that have made the planet their home.
-        </p>
-        <p>
-          The game combines farming and combat into a connected gameplay loop, requiring players to balance growing the ecosystem with defending it from threats. The project explored how players learn and interact with multiple systems, how feedback supports decision-making, and how progression can connect different gameplay activities.
-        </p>
-        <p>
-          Developed over three months by a ten-member team, the project followed an iterative development process that included a project pitch, asset and requirements documentation, weekly sprint reviews, and prototype, alpha, beta, and final product demonstrations.
-        </p>
-      </div>
-
-      <div class="project-container">
-        <h2>Contributions</h2>
-        <p>
-          As Test Lead, I focused on implementing unit and functionality testing with players, analysing Unity Analytics, identifying and recommending bug resolutions, and balancing gameplay features. I also contributed to game design and lead meetings, coded day-night cycles, 3D and 2D lighting systems, and UI elements, prepared project reports, and participated in the final demonstration.
-        </p>
-        <h3>Start Menu</h3>
-        <img src="assets/images/img_e.x.o._menu.jpg" alt="Menu" loading="lazy">
-        <h3>Day Play</h3>
-        <img src="assets/images/img_e.x.o._day.jpg" alt="Day Play" loading="lazy">
-        <h3>Night Play</h3>
-        <img src="assets/images/img_e.x.o._night.jpg" alt="Night Play" loading="lazy">
-        <h3>Status Check</h3>
-        <img src="assets/images/img_e.x.o._status.jpg" alt="Status Check" loading="lazy" >
-      </div>
-
-      <div class="project-container">
-        <h2>Play Our Game</h2>
-        <iframe frameborder="0" src="https://itch.io/embed/1506858" width="552" height="167">
-            <a href="https://cailar-k.itch.io/exo">E.X.O. by CailaR-K</a>
-        </iframe>
-      </div>
-    </div>
-
-    <!-- Footer section -->
-    <hr class="divider"></hr>
-    <footer class = "footer">
-      <a href="mailto:caila.robson-kullman@protonmail.com" target="_blank">
-        <img src="assets/icons/icon-email.svg" alt="Email" loading="lazy" class="socicon"/>
+      <a class="next-project" href="space_pirates.html">
+        <div class="wrap next-project__inner">
+          <div>
+            <p class="eyebrow c-accent-soft" style="margin-bottom:16px">Next additional project · 07</p>
+            <p class="next-project__title">Space Pirates</p>
+            <p class="next-project__summary">Built a dungeon-crawler that combines exploration and progression with systems designed to help players succeed.</p>
+          </div>
+          <span class="next-project__arrow" aria-hidden="true">→</span>
+        </div>
       </a>
-      <a href="https://www.linkedin.com/in/caila-robson-kullman-72b5b3263/" target="_blank">
-        <img src="assets/icons/icon-linkedin.svg" alt="Linkedin" loading="lazy" class="socicon"/>
-      </a>
+    </article>
+
+  </main>
+
+  <!-- Footer -->
+  <footer class="site-footer">
+    <div class="wrap site-footer__inner">
+      <span class="site-footer__name">Caila Robson-Kullman</span>
+      <nav aria-label="Footer">
+        <a href="mailto:caila.robson-kullman@protonmail.com">Email</a>
+        <a href="https://www.linkedin.com/in/caila-robson-kullman-72b5b3263/" target="_blank" rel="noopener">LinkedIn ↗</a>
+        <a href="assets/files/Caila_Robson-Kullman_Resume.pdf" target="_blank" rel="noopener">Resume PDF ↗</a>
+        <a href="#main" data-top>Back to top ↑</a>
+      </nav>
+      <small>&copy; Caila Robson-Kullman · Saskatoon, SK</small>
     </div>
-      <p>&copy; Caila Robson-Kullman</p>
-    </footer>
-    </section>
+  </footer>
+</div>
 
-    <!-- Scroll section -->
-    <i onclick="topFunction()" class="scroll-up" id="scroll-up">
-      <img src="assets/icons/icon-arrow-up.svg" class="socicon up-arrow" alt="scroll-up">
-    </i>
-
-    <!-- Website scripts -->
-    <script src="assets/js/javascripts.js"></script>
-  </body>
+<script src="assets/js/javascripts.js" defer></script>
+</body>
 </html>
