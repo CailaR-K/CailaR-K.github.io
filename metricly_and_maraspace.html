@@ -1,10 +1,16 @@
 <!DOCTYPE html>
-<html lang="en">
+<html lang="en" class="is-locked">
 <head>
   <meta charset="utf-8">
   <meta name="viewport" content="width=device-width, initial-scale=1">
   <title>MetricLy &amp; MaraSpace — Caila Robson-Kullman</title>
   <meta name="description" content="Designed connected consumer and professional platforms for personalized AI home-furnishing discovery.">
+  <!-- Password-protected case study: keep it out of search results -->
+  <meta name="robots" content="noindex, nofollow">
+  <script>
+    // Skip the password screen if it was already entered in this browser session.
+    try { if (sessionStorage.getItem('crk-unlocked-metricly') === 'yes') document.documentElement.classList.remove('is-locked'); } catch (e) {}
+  </script>
 
   <!-- Fonts -->
   <link rel="preconnect" href="https://fonts.googleapis.com">
@@ -60,7 +66,29 @@
 
   <main id="main" tabindex="-1">
 
-    <article style="--accent:#9A4F32;--tint:#EEE1D3">
+    <!-- Password screen (shown until the correct password is entered) -->
+    <section class="gate" aria-labelledby="gate-h" style="--accent:#9A4F32;--tint:#EEE1D3">
+      <div class="wrap gate__inner">
+        <a class="text-link" style="font-size:14px;text-decoration:none" href="index.html#selected-work"><span aria-hidden="true">←</span> All work</a>
+        <div class="gate__card">
+          <p class="eyebrow c-accent">Protected case study · 01</p>
+          <h1 id="gate-h" class="gate__title">MetricLy &amp; MaraSpace</h1>
+          <p class="gate__text">This case study is password-protected. Enter the password to view the project.</p>
+          <form class="gate__form" data-gate data-gate-key="metricly" novalidate>
+            <label class="eyebrow eyebrow--sm c-muted" for="gate-pw">Password</label>
+            <div class="gate__row">
+              <input class="gate__input" id="gate-pw" name="password" type="password" autocomplete="off" required aria-describedby="gate-error">
+              <button class="btn btn--dark gate__btn" type="submit">View Project <span aria-hidden="true">→</span></button>
+            </div>
+            <p class="gate__error" id="gate-error" role="alert"></p>
+          </form>
+          <noscript><p class="gate__text">Please enable JavaScript to enter the password.</p></noscript>
+          <p class="gate__help">Don't have the password? <a href="contact.html">Get in touch</a>.</p>
+        </div>
+      </div>
+    </section>
+
+    <article id="case-study" style="--accent:#9A4F32;--tint:#EEE1D3">
       <header class="cs-head">
         <div class="wrap cs-head__inner">
           <a class="text-link" style="font-size:14px;text-decoration:none" href="index.html#selected-work"><span aria-hidden="true">←</span> All work</a>

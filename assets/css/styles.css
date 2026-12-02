@@ -407,3 +407,27 @@ figcaption { margin-top: 10px; font-size: 13px; color: var(--muted); }
 .feature__media, .card__media { background: var(--tint); }
 .card .num { font-size: 15px; }
 
+/* ---------- Password-protected case study ----------
+   Only pages with <html class="is-locked"> and a .gate section use this. */
+.gate { display: none; }
+.is-locked .gate { display: block; }
+.is-locked #case-study { display: none; }
+.gate { background: var(--tint); }
+.gate__inner { padding-top: clamp(32px, 5vw, 64px); padding-bottom: clamp(64px, 10vw, 144px); min-height: calc(100vh - 69px - 110px); display: flex; flex-direction: column; }
+.gate__card { margin: clamp(48px, 8vw, 112px) auto 0; width: 100%; max-width: 560px; background: var(--paper-raised); border: 1px solid var(--rule-soft); border-radius: 6px; padding: clamp(28px, 5vw, 56px); }
+.gate__title { margin-top: 14px; font-family: var(--serif); font-weight: 300; font-size: clamp(40px, 6vw, 64px); line-height: .98; letter-spacing: -.03em; text-wrap: balance; }
+.gate__text { margin-top: 18px; font-size: 16px; line-height: 1.6; color: var(--ink-3); }
+.gate__form { margin-top: 32px; display: flex; flex-direction: column; gap: 10px; }
+.gate__row { display: flex; flex-wrap: wrap; gap: 10px; }
+.gate__input {
+  flex: 1 1 200px; min-width: 0; min-height: 48px; padding: 0 20px;
+  border: 1px solid var(--ink); border-radius: 999px; background: var(--paper);
+  color: var(--ink); font: 400 16px var(--sans);
+}
+.gate__input:focus-visible { outline: 2px solid var(--accent); outline-offset: 2px; }
+.gate__input[aria-invalid="true"] { border-color: #A33A2A; }
+.gate__btn { flex: 0 0 auto; border: 0; cursor: pointer; font-family: var(--sans); }
+.gate__error { min-height: 1.5em; font-size: 14px; font-weight: 500; color: #A33A2A; }
+.gate__help { margin-top: 20px; padding-top: 20px; border-top: 1px solid var(--rule); font-size: 14px; color: var(--muted); }
+@media (max-width: 479px) { .gate__btn { flex: 1 1 100%; justify-content: center; } }
+#case-study h1[tabindex="-1"]:focus { outline: none; }

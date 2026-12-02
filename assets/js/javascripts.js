@@ -86,6 +86,43 @@
     update();
   }
 
+  /* ---------- Password-protected case study ----------
+     Runs only on pages that include a [data-gate] form (MetricLy & MaraSpace).
+     Note: this is a simple visitor gate, not real security — a static site's
+     HTML can always be read directly. */
+  var GATE_PASSWORD = '10';
+  var gate = document.querySelector('[data-gate]');
+
+  if (gate) {
+    var input = gate.querySelector('input');
+    var error = gate.querySelector('.gate__error');
+    var storageKey = 'crk-unlocked-' + gate.getAttribute('data-gate-key');
+
+    gate.addEventListener('submit', function (e) {
+      e.preventDefault();
+      if (input.value.trim() === GATE_PASSWORD) {
+        try { sessionStorage.setItem(storageKey, 'yes'); } catch (err) {}
+        document.documentElement.classList.remove('is-locked');
+        window.scrollTo(0, 0);
+        var title = document.querySelector('#case-study h1');
+        if (title) { title.setAttribute('tabindex', '-1'); title.focus({ preventScroll: true }); }
+        // The contents list measures sections that were hidden until now.
+        window.dispatchEvent(new Event('scroll'));
+      } else {
+        error.textContent = input.value ? 'Incorrect password. Please try again.' : 'Please enter the password.';
+        input.setAttribute('aria-invalid', 'true');
+        input.select();
+      }
+    });
+
+    input.addEventListener('input', function () {
+      if (input.getAttribute('aria-invalid')) {
+        input.removeAttribute('aria-invalid');
+        error.textContent = '';
+      }
+    });
+  }
+
   /* ---------- Back to top ---------- */
   document.querySelectorAll('[data-top]').forEach(function (link) {
     link.addEventListener('click', function (e) {
