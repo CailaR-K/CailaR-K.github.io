@@ -61,12 +61,27 @@
   /* ---------- PDF slideshows ----------
      Markup: <figure data-pdf-gallery data-src="file.pdf"> with a <canvas>,
      an <ol data-pdf-captions> (one <li> per page), a [data-caption],
-     and [data-prev]/[data-next] buttons. Pages are drawn with PDF.js. */
-  var PDFJS_URL = 'https://cdn.jsdelivr.net/npm/pdfjs-dist@4.10.38/build/pdf.min.mjs';
-  var PDFJS_WORKER = 'https://cdn.jsdelivr.net/npm/pdfjs-dist@4.10.38/build/pdf.worker.min.mjs';
+     and [data-prev]/[data-next] buttons. Pages are drawn with PDF.js.
+     Current browsers get the modern PDF.js build; older ones (or any where
+     the modern build fails) get the legacy build, which adds what they lack.
+     If neither works, the "Open PDF" link is shown instead. */
+  var PDFJS_BASE = 'https://cdn.jsdelivr.net/npm/pdfjs-dist@4.10.38/';
   var pdfGalleries = document.querySelectorAll('[data-pdf-gallery]');
 
-  function setupPdfGallery(pdfjsLib, gallery) {
+  function loadPdfJs(legacy) {
+    var base = PDFJS_BASE + (legacy ? 'legacy/' : '') + 'build/';
+    // import() is wrapped so very old browsers that can't parse it don't
+    // lose the rest of this file; they go straight to the fallback link.
+    var load;
+    try { load = new Function('u', 'return import(u)'); }
+    catch (err) { return Promise.reject(err); }
+    return load(base + 'pdf.min.mjs').then(function (lib) {
+      lib.GlobalWorkerOptions.workerSrc = base + 'pdf.worker.min.mjs';
+      return lib;
+    });
+  }
+
+  function setupPdfGallery(gallery) {
     var canvas = gallery.querySelector('canvas');
     var caption = gallery.querySelector('[data-caption]');
     var captions = Array.prototype.map.call(gallery.querySelectorAll('[data-pdf-captions] li'), function (li) {
@@ -93,10 +108,19 @@
       return cache[n];
     }
 
+    // After the first page shows, prepare the rest one at a time so later
+    // clicks are instant.
+    function warmUp(n) {
+      if (!doc || n > doc.numPages) return;
+      renderPage(n).then(function () { warmUp(n + 1); }, function () {});
+    }
+
     function render() {
       var n = page;
+      gallery.classList.add('is-busy'); // fades the slide until the page is drawn
       return renderPage(n).then(function (off) {
         if (n !== page) return; // the visitor has already moved on
+        gallery.classList.remove('is-busy');
         canvas.width = off.width;
         canvas.height = off.height;
         canvas.style.aspectRatio = off.ratio;
@@ -105,7 +129,6 @@
         canvas.setAttribute('aria-label', label);
         caption.textContent = label + ' · ' + n + ' of ' + doc.numPages;
         gallery.classList.add('is-ready');
-        renderPage(n % doc.numPages + 1); // get the next page ready
       });
     }
 
@@ -128,27 +151,36 @@
         if (!doc || w === lastWidth) return;
         lastWidth = w;
         cache = {};
-        render();
+        render().then(function () { warmUp(1); });
       }, 200);
     });
 
-    pdfjsLib.getDocument(gallery.getAttribute('data-src')).promise.then(function (d) {
-      doc = d;
-      prev.disabled = next.disabled = false;
-      return render();
-    }).catch(function () {
-      gallery.classList.add('is-failed');
-    });
+    // Open the PDF with one build and show page 1; resolves once it's drawn.
+    function open(lib, legacy) {
+      return lib.getDocument(gallery.getAttribute('data-src')).promise.then(function (d) {
+        doc = d; page = 1; cache = {};
+        return render();
+      }).then(function () {
+        prev.disabled = next.disabled = false;
+        warmUp(2);
+        gallery.setAttribute('data-pdfjs', legacy ? 'legacy' : 'modern');
+      }, function (err) {
+        doc = null;
+        throw err;
+      });
+    }
+
+    function attempt(legacy) {
+      return loadPdfJs(legacy).then(function (lib) { return open(lib, legacy); });
+    }
+
+    var modernOk = typeof Promise.withResolvers === 'function';
+    (modernOk ? attempt(false) : Promise.reject())
+      .catch(function () { return attempt(true); })
+      .catch(function () { gallery.classList.add('is-failed'); });
   }
 
-  if (pdfGalleries.length) {
-    import(PDFJS_URL).then(function (pdfjsLib) {
-      pdfjsLib.GlobalWorkerOptions.workerSrc = PDFJS_WORKER;
-      pdfGalleries.forEach(function (g) { setupPdfGallery(pdfjsLib, g); });
-    }).catch(function () {
-      pdfGalleries.forEach(function (g) { g.classList.add('is-failed'); });
-    });
-  }
+  pdfGalleries.forEach(setupPdfGallery);
 
   /* ---------- Contents highlight ---------- */
   var tocLinks = document.querySelectorAll('.toc a');
