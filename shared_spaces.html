@@ -12,7 +12,7 @@
   <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Instrument+Sans:wght@400;500;600&amp;family=Newsreader:ital,opsz,wght@0,6..72,300;0,6..72,400;0,6..72,500;1,6..72,300;1,6..72,400&amp;display=swap">
 
   <!-- Styles -->
-  <link rel="stylesheet" href="assets/css/styles.css?v=20261203">
+  <link rel="stylesheet" href="assets/css/styles.css?v=20261204">
   <!-- Without JavaScript the slides can't load, so offer the PDF instead. -->
   <noscript><style>.pdf-stage__loading{display:none}.pdf-stage__failed{display:inline}.pdf-open{display:inline-block}</style></noscript>
 
@@ -274,19 +274,27 @@
           <p class="para">The structure was designed around:</p>
           <ol class="flow"><li><span class="flow__step"><span>01</span>Discover</span><span class="flow__arrow" aria-hidden="true">→</span></li><li><span class="flow__step"><span>02</span>Explore</span><span class="flow__arrow" aria-hidden="true">→</span></li><li><span class="flow__step"><span>03</span>Interact</span><span class="flow__arrow" aria-hidden="true">→</span></li><li><span class="flow__step"><span>04</span>Learn</span><span class="flow__arrow" aria-hidden="true">→</span></li><li><span class="flow__step"><span>05</span>Connect</span></li></ol>
           <p class="para">This established the foundation for the application’s navigation and interaction patterns.</p>
-          <figure class="figure" data-gallery>
+          <figure class="figure" data-pdf-gallery data-src="assets/files/shared_spaces_information_architecture.pdf">
             <div class="figure__frame">
-              <div data-slide><img src="assets/images/img_shared_spaces_sitemap1.jpg" width="1890" height="1059" alt="Sitemap version 1: the first structure for the app's main sections" loading="lazy"></div>
-              <div data-slide hidden><img src="assets/images/img_shared_spaces_sitemap2.jpg" width="1890" height="1059" alt="Sitemap version 2: refined sections and navigation" loading="lazy"></div>
-              <div data-slide hidden><img src="assets/images/img_shared_spaces_sitemap3.jpg" width="1890" height="1059" alt="Sitemap version 3: the final colour-coded information architecture" loading="lazy"></div>
-            </div>
-            <div class="gallery__bar">
-              <figcaption data-caption aria-live="polite">Sitemap version 1: the first structure for the app's main sections · 1 of 3</figcaption>
-              <div class="gallery__btns">
-                <button type="button" class="round-btn" data-prev aria-label="Previous image">←</button>
-                <button type="button" class="round-btn" data-next aria-label="Next image">→</button>
+              <div class="pdf-stage">
+                <canvas role="img" aria-label="Sitemaps"></canvas>
+                <p class="pdf-stage__status"><span class="pdf-stage__loading">Loading sitemaps…</span><span class="pdf-stage__failed">The slideshow couldn't load. Use “Open PDF” below.</span></p>
               </div>
             </div>
+            <ol data-pdf-captions hidden>
+              <li>Sitemap version 1: the first structure for the app's main sections</li>
+              <li>Sitemap version 2, early draft: how users move from Discover, Scan, and Search to artwork, artist, and gallery pages</li>
+              <li>Sitemap version 2: refined sections and navigation</li>
+              <li>Sitemap version 3: the final colour-coded information architecture</li>
+            </ol>
+            <div class="gallery__bar">
+              <figcaption data-caption aria-live="polite">Sitemaps</figcaption>
+              <div class="gallery__btns">
+                <button type="button" class="round-btn" data-prev aria-label="Previous page" disabled>←</button>
+                <button type="button" class="round-btn" data-next aria-label="Next page" disabled>→</button>
+              </div>
+            </div>
+            <a class="pdf-open" href="assets/files/shared_spaces_information_architecture.pdf" target="_blank" rel="noopener">Open PDF ↗</a>
           </figure>
           <h3>Sketching &amp; Concepts</h3>
           <p class="para">I used rapid sketching to explore different approaches to the application’s main interfaces, focusing on artwork discovery and clear pathways into content.</p>
@@ -424,6 +432,6 @@
   </footer>
 </div>
 
-<script src="assets/js/javascripts.js?v=20261203" defer></script>
+<script src="assets/js/javascripts.js?v=20261204" defer></script>
 </body>
 </html>

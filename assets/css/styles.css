@@ -433,7 +433,7 @@ figcaption { margin-top: 10px; font-size: 13px; color: var(--muted); }
 #case-study h1[tabindex="-1"]:focus { outline: none; }
 
 /* ---------- PDF slideshow (case studies) ---------- */
-.pdf-stage { position: relative; }
+.pdf-stage { position: relative; display: flex; align-items: center; justify-content: center; }
 .pdf-stage canvas { display: block; width: 100%; height: auto; aspect-ratio: 16 / 9; border-radius: 2px; background: var(--paper-raised); transition: opacity .2s ease; }
 .is-ready.is-busy canvas { opacity: .55; cursor: progress; }
 .pdf-stage__status { position: absolute; inset: 0; display: flex; align-items: center; justify-content: center; font-size: 14px; color: var(--muted); }

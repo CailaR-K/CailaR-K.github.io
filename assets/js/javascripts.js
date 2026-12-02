@@ -165,11 +165,26 @@
       }, 200);
     });
 
+    // Size the slide area to the tallest page, so the caption and arrows
+    // stay put when pages have different shapes.
+    function fitStage() {
+      var jobs = [];
+      for (var i = 1; i <= doc.numPages; i++) jobs.push(doc.getPage(i));
+      return Promise.all(jobs).then(function (pages) {
+        var tallest = 0;
+        pages.forEach(function (p) {
+          var v = p.getViewport({ scale: 1 });
+          tallest = Math.max(tallest, v.height / v.width);
+        });
+        canvas.parentNode.style.aspectRatio = '1000 / ' + Math.round(tallest * 1000);
+      });
+    }
+
     // Open the PDF with one build and show page 1; resolves once it's drawn.
     function open(lib, legacy) {
       return lib.getDocument(gallery.getAttribute('data-src')).promise.then(function (d) {
         doc = d; page = 1; cache = {}; kept = [];
-        return render();
+        return fitStage().then(render);
       }).then(function () {
         prev.disabled = next.disabled = false;
         gallery.setAttribute('data-pdfjs', legacy ? 'legacy' : 'modern');
