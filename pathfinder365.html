@@ -13,6 +13,8 @@
 
   <!-- Styles -->
   <link rel="stylesheet" href="assets/css/styles.css?v=20261205">
+  <!-- Without JavaScript the slides can't load, so offer the PDF instead. -->
+  <noscript><style>.pdf-stage__loading{display:none}.pdf-stage__failed{display:inline}.pdf-open{display:inline-block}</style></noscript>
 
   <!-- Favicons -->
   <link rel="apple-touch-icon" sizes="180x180" href="assets/icons/icon-crk-large.png">
@@ -171,21 +173,28 @@
           <h3>Personas</h3>
           <p class="para">To better understand the different needs, goals, and behaviours of Pathfinder365’s users, I created personas representing four key user groups: serious travellers, casual travellers, singular business owners, and varied business owners.</p>
           <p class="para">These personas helped build empathy for the people using the platform and provided a reference point throughout the design process. They also helped identify the different requirements the booking system would need to support across both travellers and tourism businesses.</p>
-          <figure class="figure" data-gallery>
+          <figure class="figure" data-pdf-gallery data-src="assets/files/pathfinder365_personas.pdf">
             <div class="figure__frame">
-              <div data-slide><img src="assets/images/img_pathfinder365_persona1.jpg" width="2398" height="1346" alt="Overview of the four personas: serious traveller, casual traveller, singular business owner, and varied business owner" loading="lazy"></div>
-              <div data-slide hidden><img src="assets/images/img_pathfinder365_persona2.jpg" width="2396" height="1348" alt="Oliver, the serious traveller: personality, involvement in tourism, and quote" loading="lazy"></div>
-              <div data-slide hidden><img src="assets/images/img_pathfinder365_persona3.jpg" width="2394" height="1342" alt="Alice, the casual traveller: personality, involvement in tourism, and quote" loading="lazy"></div>
-              <div data-slide hidden><img src="assets/images/img_pathfinder365_persona4.jpg" width="2394" height="1344" alt="David, the singular business owner: personality, involvement in tourism, and quote" loading="lazy"></div>
-              <div data-slide hidden><img src="assets/images/img_pathfinder365_persona5.jpg" width="2394" height="1344" alt="Violet, the varied business owner: personality, involvement in tourism, and quote" loading="lazy"></div>
-            </div>
-            <div class="gallery__bar">
-              <figcaption data-caption aria-live="polite">Overview of the four personas: serious traveller, casual traveller, singular business owner, and varied business owner · 1 of 5</figcaption>
-              <div class="gallery__btns">
-                <button type="button" class="round-btn" data-prev aria-label="Previous image">←</button>
-                <button type="button" class="round-btn" data-next aria-label="Next image">→</button>
+              <div class="pdf-stage">
+                <canvas role="img" aria-label="Personas"></canvas>
+                <p class="pdf-stage__status"><span class="pdf-stage__loading">Loading personas…</span><span class="pdf-stage__failed">The slideshow couldn't load. Use “Open PDF” below.</span></p>
               </div>
             </div>
+            <ol data-pdf-captions hidden>
+              <li>Overview of the four personas: serious traveller, casual traveller, singular business owner, and varied business owner</li>
+              <li>Oliver, the serious traveller: personality, involvement in tourism, and quote</li>
+              <li>Alice, the casual traveller: personality, involvement in tourism, and quote</li>
+              <li>David, the singular business owner: personality, involvement in tourism, and quote</li>
+              <li>Violet, the varied business owner: personality, involvement in tourism, and quote</li>
+            </ol>
+            <div class="gallery__bar">
+              <figcaption data-caption aria-live="polite">Personas</figcaption>
+              <div class="gallery__btns">
+                <button type="button" class="round-btn" data-prev aria-label="Previous page" disabled>←</button>
+                <button type="button" class="round-btn" data-next aria-label="Next page" disabled>→</button>
+              </div>
+            </div>
+            <a class="pdf-open" href="assets/files/pathfinder365_personas.pdf" target="_blank" rel="noopener">Open PDF ↗</a>
           </figure>
           <h3>Walkthroughs</h3>
           <p class="para">I conducted walkthroughs by stepping through the platform from the perspective of each persona, considering their goals, needs, and potential pain points.</p>
