@@ -198,10 +198,25 @@
       return loadPdfJs(legacy).then(function (lib) { return open(lib, legacy); });
     }
 
-    var modernOk = typeof Promise.withResolvers === 'function';
-    (modernOk ? attempt(false) : Promise.reject())
-      .catch(function () { return attempt(true); })
-      .catch(function () { gallery.classList.add('is-failed'); });
+    function start() {
+      lastWidth = canvas.parentNode.clientWidth;
+      var modernOk = typeof Promise.withResolvers === 'function';
+      (modernOk ? attempt(false) : Promise.reject())
+        .catch(function () { return attempt(true); })
+        .catch(function () { gallery.classList.add('is-failed'); });
+    }
+
+    // Wait until the slideshow is on screen with a width (for example, after
+    // the password gate is unlocked) before drawing pages to fit it.
+    var stage = canvas.parentNode;
+    if (stage.clientWidth > 0 || typeof ResizeObserver === 'undefined') {
+      start();
+    } else {
+      var watcher = new ResizeObserver(function () {
+        if (stage.clientWidth > 0) { watcher.disconnect(); start(); }
+      });
+      watcher.observe(stage);
+    }
   }
 
   pdfGalleries.forEach(setupPdfGallery);
