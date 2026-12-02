@@ -13,6 +13,8 @@
 
   <!-- Styles -->
   <link rel="stylesheet" href="assets/css/styles.css?v=20261203">
+  <!-- Without JavaScript the slides can't load, so offer the PDF instead. -->
+  <noscript><style>.pdf-stage__loading{display:none}.pdf-stage__failed{display:inline}.pdf-open{display:inline-block}</style></noscript>
 
   <!-- Favicons -->
   <link rel="apple-touch-icon" sizes="180x180" href="assets/icons/icon-crk-large.png">
@@ -179,19 +181,26 @@
           </figure>
           <p class="para">During two-hour workshops, participants completed worksheets independently before discussing their experiences and ideas as a group. We explored positive and negative experiences with art, current obstacles, needs and preferences, potential solutions, and how technology could improve engagement.</p>
           <p class="para">One participant described enjoying a museum experience in France with his daughter and valuing the shared experience, but later regretting that they could not continue exploring art together because of their physical separation.</p>
-          <figure class="figure" data-gallery>
+          <figure class="figure" data-pdf-gallery data-src="assets/files/shared_spaces_workshop_form.pdf">
             <div class="figure__frame">
-              <div data-slide><img src="assets/images/img_shared_spaces_worksheet1.jpg" width="1890" height="1059" alt="Workshop worksheet 1: describe an enjoyable art experience" loading="lazy"></div>
-              <div data-slide hidden><img src="assets/images/img_shared_spaces_worksheet2.jpg" width="1890" height="1059" alt="Workshop worksheet 2: describe an art experience that was not enjoyable" loading="lazy"></div>
-              <div data-slide hidden><img src="assets/images/img_shared_spaces_worksheet3.jpg" width="1890" height="1059" alt="Workshop worksheet 3: the main challenges you are facing" loading="lazy"></div>
-            </div>
-            <div class="gallery__bar">
-              <figcaption data-caption aria-live="polite">Workshop worksheet 1: describe an enjoyable art experience · 1 of 3</figcaption>
-              <div class="gallery__btns">
-                <button type="button" class="round-btn" data-prev aria-label="Previous image">←</button>
-                <button type="button" class="round-btn" data-next aria-label="Next image">→</button>
+              <div class="pdf-stage">
+                <canvas role="img" aria-label="Workshop worksheets"></canvas>
+                <p class="pdf-stage__status"><span class="pdf-stage__loading">Loading worksheets…</span><span class="pdf-stage__failed">The slideshow couldn't load. Use “Open PDF” below.</span></p>
               </div>
             </div>
+            <ol data-pdf-captions hidden>
+              <li>Workshop worksheet 1: describe an enjoyable art experience</li>
+              <li>Workshop worksheet 2: describe an art experience that was not enjoyable</li>
+              <li>Workshop worksheet 3: the main challenges you are facing and the supports you'd like to see</li>
+            </ol>
+            <div class="gallery__bar">
+              <figcaption data-caption aria-live="polite">Workshop worksheets</figcaption>
+              <div class="gallery__btns">
+                <button type="button" class="round-btn" data-prev aria-label="Previous page" disabled>←</button>
+                <button type="button" class="round-btn" data-next aria-label="Next page" disabled>→</button>
+              </div>
+            </div>
+            <a class="pdf-open" href="assets/files/shared_spaces_workshop_form.pdf" target="_blank" rel="noopener">Open PDF ↗</a>
           </figure>
           <h3>Affinity Diagramming</h3>
           <p class="para">The team conducted one-on-one interviews with 101 artists and arts administrators across Saskatchewan. We used affinity diagramming to organize the qualitative data and identify recurring themes.</p>
@@ -213,22 +222,32 @@
           </figure>
           <h3>Personas</h3>
           <p class="para">The research informed five personas representing different user behaviours, needs, and motivations. These helped the team communicate research findings and consider how different people might interact with the Shared Spaces service.</p>
-          <figure class="figure" data-gallery>
+          <figure class="figure">
+            <div class="figure__frame"><img src="assets/images/img_shared_spaces_persona.jpg" width="1890" height="1059" alt="Overview of the five personas: Greg, Elizabeth, Violet, Stephanie, and Sarah" loading="lazy"></div>
+            <figcaption>Overview of the five personas: Greg, Elizabeth, Violet, Stephanie, and Sarah</figcaption>
+          </figure>
+          <figure class="figure" data-pdf-gallery data-src="assets/files/shared_spaces_personas.pdf">
             <div class="figure__frame">
-              <div data-slide><img src="assets/images/img_shared_spaces_persona.jpg" width="1890" height="1059" alt="Overview of the five personas: Greg, Elizabeth, Violet, Stephanie, and Sarah" loading="lazy"></div>
-              <div data-slide hidden><img src="assets/images/img_shared_spaces_persona1.jpg" width="1890" height="1059" alt="Greg: started visiting galleries because of his daughter's interest in art" loading="lazy"></div>
-              <div data-slide hidden><img src="assets/images/img_shared_spaces_persona2.jpg" width="1890" height="1059" alt="Elizabeth: sees time, money, and connection as the main barriers to making art" loading="lazy"></div>
-              <div data-slide hidden><img src="assets/images/img_shared_spaces_persona3.jpg" width="1890" height="1059" alt="Violet: wishes there was a venue where she and her friends could hold shows" loading="lazy"></div>
-              <div data-slide hidden><img src="assets/images/img_shared_spaces_persona4.jpg" width="1890" height="1059" alt="Stephanie: wants art to come to her community instead of having to leave it" loading="lazy"></div>
-              <div data-slide hidden><img src="assets/images/img_shared_spaces_persona5.jpg" width="1890" height="1059" alt="Sarah: feels Saskatoon's arts community is hard to break into" loading="lazy"></div>
-            </div>
-            <div class="gallery__bar">
-              <figcaption data-caption aria-live="polite">Overview of the five personas: Greg, Elizabeth, Violet, Stephanie, and Sarah · 1 of 6</figcaption>
-              <div class="gallery__btns">
-                <button type="button" class="round-btn" data-prev aria-label="Previous image">←</button>
-                <button type="button" class="round-btn" data-next aria-label="Next image">→</button>
+              <div class="pdf-stage">
+                <canvas role="img" aria-label="Personas"></canvas>
+                <p class="pdf-stage__status"><span class="pdf-stage__loading">Loading personas…</span><span class="pdf-stage__failed">The slideshow couldn't load. Use “Open PDF” below.</span></p>
               </div>
             </div>
+            <ol data-pdf-captions hidden>
+              <li>Greg: started visiting galleries because of his daughter's interest in art</li>
+              <li>Elizabeth: sees time, money, and connection as the main barriers to making art</li>
+              <li>Violet: wishes there was a venue where she and her friends could hold shows</li>
+              <li>Stephanie: wants art to come to her community instead of having to leave it</li>
+              <li>Sarah: feels Saskatoon's arts community is hard to break into</li>
+            </ol>
+            <div class="gallery__bar">
+              <figcaption data-caption aria-live="polite">Personas</figcaption>
+              <div class="gallery__btns">
+                <button type="button" class="round-btn" data-prev aria-label="Previous page" disabled>←</button>
+                <button type="button" class="round-btn" data-next aria-label="Next page" disabled>→</button>
+              </div>
+            </div>
+            <a class="pdf-open" href="assets/files/shared_spaces_personas.pdf" target="_blank" rel="noopener">Open PDF ↗</a>
           </figure>
           <h3>Service Design</h3>
           <p class="para">The User Engagement Team created service blueprints for the five personas to understand how users might interact with Shared Spaces across different touchpoints.</p>
