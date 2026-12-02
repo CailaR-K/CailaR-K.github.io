@@ -13,6 +13,8 @@
 
   <!-- Styles -->
   <link rel="stylesheet" href="assets/css/styles.css">
+  <!-- Without JavaScript the slides can't load, so offer the PDF instead. -->
+  <noscript><style>.pdf-stage__loading{display:none}.pdf-stage__failed{display:inline}.pdf-open{display:inline-block}</style></noscript>
 
   <!-- Favicons -->
   <link rel="apple-touch-icon" sizes="180x180" href="assets/icons/icon-crk-large.png">
@@ -180,22 +182,29 @@
           <p class="para">This work provided a foundation for product development while helping ensure that the application addressed the needs of its intended users.</p>
           <h3>Personas</h3>
           <p class="para">Personas were created to represent different types of plant owners and understand their goals, behaviors, and challenges.</p>
-          <figure class="figure" data-gallery>
+          <figure class="figure" data-pdf-gallery data-src="assets/files/i_wet_my_plants_persona.pdf">
             <div class="figure__frame">
-              <div data-slide><img src="assets/images/img_i_wet_my_plants_persona1.jpg" width="1890" height="1059" alt="Overview of the five personas: casual, hobbyist, greenhouse keeper, housekeeper, and collector" loading="lazy"></div>
-              <div data-slide hidden><img src="assets/images/img_i_wet_my_plants_persona2.jpg" width="1890" height="1059" alt="Horatio, the casual plant owner (up to 10 plants), who wants beginner care advice" loading="lazy"></div>
-              <div data-slide hidden><img src="assets/images/img_i_wet_my_plants_persona3.jpg" width="1890" height="1059" alt="Jimmy, the housekeeper, who wants to know exactly which tasks to do at a friend's house" loading="lazy"></div>
-              <div data-slide hidden><img src="assets/images/img_i_wet_my_plants_persona4.jpg" width="1890" height="1059" alt="Helena, the hobbyist (up to 100 plants), who wants to track specialized care and propagation" loading="lazy"></div>
-              <div data-slide hidden><img src="assets/images/img_i_wet_my_plants_persona5.jpg" width="1890" height="1059" alt="Reginald, the collector (100+ plants), who wants to track plants to sell and keep his collection thriving" loading="lazy"></div>
-              <div data-slide hidden><img src="assets/images/img_i_wet_my_plants_persona6.jpg" width="1890" height="1059" alt="Ashe, the greenhouse keeper (250+ plants), who wants to keep track of watering and fertilizing times" loading="lazy"></div>
-            </div>
-            <div class="gallery__bar">
-              <figcaption data-caption aria-live="polite">Overview of the five personas: casual, hobbyist, greenhouse keeper, housekeeper, and collector · 1 of 6</figcaption>
-              <div class="gallery__btns">
-                <button type="button" class="round-btn" data-prev aria-label="Previous image">←</button>
-                <button type="button" class="round-btn" data-next aria-label="Next image">→</button>
+              <div class="pdf-stage">
+                <canvas role="img" aria-label="Personas"></canvas>
+                <p class="pdf-stage__status"><span class="pdf-stage__loading">Loading personas…</span><span class="pdf-stage__failed">The slideshow couldn't load. Use “Open PDF” below.</span></p>
               </div>
             </div>
+            <ol data-pdf-captions hidden>
+              <li>Overview of the five personas: casual, hobbyist, greenhouse keeper, housekeeper and collector</li>
+              <li>Horatio, the casual plant owner (up to 10 plants), who wants beginner advice on plant care</li>
+              <li>Jimmy, the housekeeper, who is plant sitting and needs to know exactly which tasks to do</li>
+              <li>Helena, the hobbyist (up to 100 plants), who wants to track specialized care and propagation</li>
+              <li>Reginald, the collector (100+ plants), who wants to track and share his collection</li>
+              <li>Ashe, the greenhouse keeper (250+ plants), who tracks watering and fertilizing for a botanical startup</li>
+            </ol>
+            <div class="gallery__bar">
+              <figcaption data-caption aria-live="polite">Personas</figcaption>
+              <div class="gallery__btns">
+                <button type="button" class="round-btn" data-prev aria-label="Previous page" disabled>←</button>
+                <button type="button" class="round-btn" data-next aria-label="Next page" disabled>→</button>
+              </div>
+            </div>
+            <a class="pdf-open" href="assets/files/i_wet_my_plants_persona.pdf" target="_blank" rel="noopener">Open PDF ↗</a>
           </figure>
           <h3>Epics and Stories</h3>
           <p class="para">User stories were developed to define the functionality required to support the different user needs identified during the design process.</p>

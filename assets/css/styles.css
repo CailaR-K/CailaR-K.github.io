@@ -431,3 +431,14 @@ figcaption { margin-top: 10px; font-size: 13px; color: var(--muted); }
 .gate__help { margin-top: 20px; padding-top: 20px; border-top: 1px solid var(--rule); font-size: 14px; color: var(--muted); }
 @media (max-width: 479px) { .gate__btn { flex: 1 1 100%; justify-content: center; } }
 #case-study h1[tabindex="-1"]:focus { outline: none; }
+
+/* ---------- PDF slideshow (case studies) ---------- */
+.pdf-stage { position: relative; }
+.pdf-stage canvas { display: block; width: 100%; height: auto; aspect-ratio: 16 / 9; border-radius: 2px; background: var(--paper-raised); }
+.pdf-stage__status { position: absolute; inset: 0; display: flex; align-items: center; justify-content: center; font-size: 14px; color: var(--muted); }
+.is-ready .pdf-stage__status { display: none; }
+.pdf-stage__failed { display: none; }
+.is-failed .pdf-stage__loading { display: none; }
+.is-failed .pdf-stage__failed { display: inline; }
+.pdf-open { display: none; margin-top: 10px; font-size: 13px; font-weight: 500; }
+.is-failed .pdf-open { display: inline-block; } /* only offered when the slides can't load */

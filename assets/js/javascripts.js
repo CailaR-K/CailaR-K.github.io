@@ -1,7 +1,8 @@
 /* =====================================================================
-   Caila Robson-Kullman — Portfolio scripts (no dependencies)
+   Caila Robson-Kullman — Portfolio scripts
    - Mobile menu
    - Image galleries in case studies
+   - PDF slideshows (loads PDF.js only on pages that have one)
    - "Contents" highlight on case study pages
    - Back to top
    ===================================================================== */
@@ -56,6 +57,98 @@
     gallery.querySelector('[data-next]').addEventListener('click', function () { show(index + 1); });
     show(0);
   });
+
+  /* ---------- PDF slideshows ----------
+     Markup: <figure data-pdf-gallery data-src="file.pdf"> with a <canvas>,
+     an <ol data-pdf-captions> (one <li> per page), a [data-caption],
+     and [data-prev]/[data-next] buttons. Pages are drawn with PDF.js. */
+  var PDFJS_URL = 'https://cdn.jsdelivr.net/npm/pdfjs-dist@4.10.38/build/pdf.min.mjs';
+  var PDFJS_WORKER = 'https://cdn.jsdelivr.net/npm/pdfjs-dist@4.10.38/build/pdf.worker.min.mjs';
+  var pdfGalleries = document.querySelectorAll('[data-pdf-gallery]');
+
+  function setupPdfGallery(pdfjsLib, gallery) {
+    var canvas = gallery.querySelector('canvas');
+    var caption = gallery.querySelector('[data-caption]');
+    var captions = Array.prototype.map.call(gallery.querySelectorAll('[data-pdf-captions] li'), function (li) {
+      return li.textContent.trim();
+    });
+    var prev = gallery.querySelector('[data-prev]');
+    var next = gallery.querySelector('[data-next]');
+    var doc = null, page = 1, cache = {};
+
+    // Draw a page to its own off-screen canvas once, then reuse it.
+    function renderPage(n) {
+      if (cache[n]) return cache[n];
+      cache[n] = doc.getPage(n).then(function (p) {
+        var base = p.getViewport({ scale: 1 });
+        var scale = (canvas.parentNode.clientWidth / base.width) * (window.devicePixelRatio || 1);
+        var viewport = p.getViewport({ scale: scale });
+        var off = document.createElement('canvas');
+        off.width = Math.floor(viewport.width);
+        off.height = Math.floor(viewport.height);
+        off.ratio = base.width + ' / ' + base.height;
+        return p.render({ canvasContext: off.getContext('2d'), viewport: viewport }).promise.then(function () { return off; });
+      });
+      cache[n].catch(function () { delete cache[n]; });
+      return cache[n];
+    }
+
+    function render() {
+      var n = page;
+      return renderPage(n).then(function (off) {
+        if (n !== page) return; // the visitor has already moved on
+        canvas.width = off.width;
+        canvas.height = off.height;
+        canvas.style.aspectRatio = off.ratio;
+        canvas.getContext('2d').drawImage(off, 0, 0);
+        var label = captions[n - 1] || ('Page ' + n);
+        canvas.setAttribute('aria-label', label);
+        caption.textContent = label + ' · ' + n + ' of ' + doc.numPages;
+        gallery.classList.add('is-ready');
+        renderPage(n % doc.numPages + 1); // get the next page ready
+      });
+    }
+
+    function go(n) {
+      if (!doc) return;
+      page = ((n - 1 + doc.numPages) % doc.numPages) + 1;
+      render();
+    }
+
+    prev.addEventListener('click', function () { go(page - 1); });
+    next.addEventListener('click', function () { go(page + 1); });
+
+    // Redraw sharper or smaller only when the width changes (not when a
+    // phone's address bar shows or hides).
+    var resizeTimer, lastWidth = canvas.parentNode.clientWidth;
+    window.addEventListener('resize', function () {
+      clearTimeout(resizeTimer);
+      resizeTimer = setTimeout(function () {
+        var w = canvas.parentNode.clientWidth;
+        if (!doc || w === lastWidth) return;
+        lastWidth = w;
+        cache = {};
+        render();
+      }, 200);
+    });
+
+    pdfjsLib.getDocument(gallery.getAttribute('data-src')).promise.then(function (d) {
+      doc = d;
+      prev.disabled = next.disabled = false;
+      return render();
+    }).catch(function () {
+      gallery.classList.add('is-failed');
+    });
+  }
+
+  if (pdfGalleries.length) {
+    import(PDFJS_URL).then(function (pdfjsLib) {
+      pdfjsLib.GlobalWorkerOptions.workerSrc = PDFJS_WORKER;
+      pdfGalleries.forEach(function (g) { setupPdfGallery(pdfjsLib, g); });
+    }).catch(function () {
+      pdfGalleries.forEach(function (g) { g.classList.add('is-failed'); });
+    });
+  }
 
   /* ---------- Contents highlight ---------- */
   var tocLinks = document.querySelectorAll('.toc a');
