@@ -89,11 +89,18 @@
     });
     var prev = gallery.querySelector('[data-prev]');
     var next = gallery.querySelector('[data-next]');
-    var doc = null, page = 1, cache = {};
+    var doc = null, page = 1, cache = {}, kept = [];
+    var KEEP = 6; // drawn pages held in memory at once
 
-    // Draw a page to its own off-screen canvas once, then reuse it.
+    // Draw a page to its own off-screen canvas, and keep the most recent few.
     function renderPage(n) {
       if (cache[n]) return cache[n];
+      kept.push(n);
+      while (kept.length > KEEP) {
+        var drop = kept.shift();
+        if (drop === page) { kept.push(drop); continue; }
+        delete cache[drop];
+      }
       cache[n] = doc.getPage(n).then(function (p) {
         var base = p.getViewport({ scale: 1 });
         var scale = (canvas.parentNode.clientWidth / base.width) * (window.devicePixelRatio || 1);
@@ -108,11 +115,13 @@
       return cache[n];
     }
 
-    // After the first page shows, prepare the rest one at a time so later
-    // clicks are instant.
-    function warmUp(n) {
-      if (!doc || n > doc.numPages) return;
-      renderPage(n).then(function () { warmUp(n + 1); }, function () {});
+    // Get the pages either side of the current one ready, so the next
+    // click is instant.
+    function prepareNeighbours(n) {
+      var total = doc.numPages;
+      [n % total + 1, (n - 2 + total) % total + 1].forEach(function (m) {
+        if (m !== n) renderPage(m).catch(function () {});
+      });
     }
 
     function render() {
@@ -129,6 +138,7 @@
         canvas.setAttribute('aria-label', label);
         caption.textContent = label + ' · ' + n + ' of ' + doc.numPages;
         gallery.classList.add('is-ready');
+        prepareNeighbours(n);
       });
     }
 
@@ -150,19 +160,18 @@
         var w = canvas.parentNode.clientWidth;
         if (!doc || w === lastWidth) return;
         lastWidth = w;
-        cache = {};
-        render().then(function () { warmUp(1); });
+        cache = {}; kept = [];
+        render();
       }, 200);
     });
 
     // Open the PDF with one build and show page 1; resolves once it's drawn.
     function open(lib, legacy) {
       return lib.getDocument(gallery.getAttribute('data-src')).promise.then(function (d) {
-        doc = d; page = 1; cache = {};
+        doc = d; page = 1; cache = {}; kept = [];
         return render();
       }).then(function () {
         prev.disabled = next.disabled = false;
-        warmUp(2);
         gallery.setAttribute('data-pdfjs', legacy ? 'legacy' : 'modern');
       }, function (err) {
         doc = null;
